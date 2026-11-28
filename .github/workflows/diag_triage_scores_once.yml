@@ -1,0 +1,51 @@
+name: Diagnose historical triage scoring
+on:
+  push:
+    paths:
+      - '.github/workflows/diag_triage_scores_once.yml'
+permissions:
+  contents: write
+jobs:
+  diag:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Compare historical note transitions
+        shell: python
+        run: |
+          import subprocess,re
+          old_commit="18d3e83bd50d9f147b43eb679e6cae072d0dbc8c"
+          old=subprocess.check_output(["git","show",f"{old_commit}:aegis_endgame_pve_dim_wishlist.txt"],text=True,encoding="utf-8")
+          targets=["3922217119","2213885190","1802315656"]
+          for h in targets:
+              print("==== ITEM",h,"====")
+              lines=old.splitlines()
+              idxs=[i for i,x in enumerate(lines) if x.startswith(f"dimwishlist:item={h}&perks=")]
+              if not idxs: continue
+              lo=max(0,idxs[0]-12); hi=min(len(lines),idxs[min(len(idxs)-1,20)]+4)
+              for x in lines[lo:hi]:
+                  if x.startswith("//notes:") or x.startswith(f"dimwishlist:item={h}&perks="):
+                      print(x)
+          # Count unique x/4 values and note changes within hashes.
+          item_re=re.compile(r"^dimwishlist:item=(\d+)&perks=")
+          note_re=re.compile(r"^//notes:(.*?)([0-4])/4(.*)$")
+          active=None; per={}
+          for line in old.splitlines():
+              m=note_re.match(line)
+              if m:
+                  active=int(m.group(2)); continue
+              m=item_re.match(line)
+              if m and active is not None:
+                  per.setdefault(int(m.group(1)),set()).add(active)
+          multi=[(h,sorted(v)) for h,v in per.items() if len(v)>1]
+          print("HASHES_WITH_MULTIPLE_TRIAGE_SCORES",len(multi))
+          print("SAMPLE",multi[:20])
+      - name: remove
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git rm .github/workflows/diag_triage_scores_once.yml
+          git commit -m "Remove triage score diagnostic"
+          git push
