@@ -76,7 +76,7 @@ jobs:
               key = (sheet, normalized)
               return key if key in note_map else None
 
-          header_re = re.compile(r"^// (.*?) \\| (.*?) \\| Aegis ([A-FS][+-]?)$")
+          header_re = re.compile(r"^// (.*?) \| (.*?) \| Aegis ([A-FS][+-]?)$")
 
           for line in lines:
               match = header_re.match(line)
