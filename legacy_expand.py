@@ -26,13 +26,13 @@ def manifest():
     m=fetch('https://www.bungie.net/Platform/Destiny2/Manifest/')['Response']
     p=m['jsonWorldComponentContentPaths']['en']
     return fetch('https://www.bungie.net'+p['DestinyInventoryItemDefinition']),fetch('https://www.bungie.net'+p['DestinyPlugSetDefinition']),m['version']
-def pools(d,plugsets):
+def pools(d,plugsets,all_sockets=False):
     s=d.get('sockets',{})
     es=s.get('socketEntries',[])
     idx=next((c.get('socketIndexes',[]) for c in s.get('socketCategories',[]) if c.get('socketCategoryHash')==4241085061),[])
-    if len(idx)<4:return None
+    if len(idx)<3:return None
     slots=[]
-    for i in idx[:4]:
+    for i in (idx if all_sockets else idx[:4]):
         if i>=len(es):return None
         e=es[i]; ps=set()
         for key in ('randomizedPlugSetHash','reusablePlugSetHash'):
@@ -43,6 +43,10 @@ def pools(d,plugsets):
         if e.get('singleInitialItemHash'):ps.add(str(e['singleInitialItemHash']))
         slots.append(ps)
     return slots
+def fingerprint(d,items,plugsets):
+    ps=pools(d,plugsets,True)
+    if not ps or len(ps)<4:return None
+    return tuple(frozenset(name(items.get(k,{})).casefold() for k in slot if name(items.get(k,{}))) for slot in ps[2:4])
 def signature(d,items):
     # Match frame by intrinsic plug name, not RPM/name alone.
     s=d.get('sockets',{})
@@ -82,6 +86,7 @@ def main():
     if found<.95*len(existing):raise RuntimeError(f'Manifest mismatch: {found}/{len(existing)} live hashes found')
     sources=collections.defaultdict(set)
     bysource={}
+    fingerprints=collections.defaultdict(set)
     for h,heads in assoc.items():
         d=items.get(h,{})
         sig=signature(d,items)
@@ -90,6 +95,8 @@ def main():
             if head in rows:
                 sources[sig].add(head)
                 bysource.setdefault(h,set()).add(head)
+                fp=fingerprint(d,items,plugsets)
+                if fp and all(fp):fingerprints[(sig,fp)].add(head)
     if len(sources)<400:raise RuntimeError(f'Manifest frame validation too narrow: {len(sources)} signatures')
     print('Current weapon signatures',len(sources))
     patch=[]; results=[]; total=0; novel_hashes=0; covered_hashes=0
@@ -110,6 +117,10 @@ def main():
         if len(heads)>1 and h in audit:
             historical=set().union(*(bysource.get(src,set()) for src in audit[h]))
             if historical:heads &= historical
+        if len(heads)>1:
+            fp=fingerprint(d,items,plugsets)
+            exact=fingerprints.get((sig,fp),set()) & heads
+            if len(exact)==1:heads=exact
         if len(heads)!=1:
             if h not in existing:results.append((name(d),h,'SKIP','ambiguous Aegis variant mapping','','',0))
             continue
@@ -118,19 +129,37 @@ def main():
         if not slotsets:
             if h not in existing:results.append((name(d),h,'SKIP','could not identify four perk sockets','','',0))
             continue
+        sparse=len(slotsets)==3
+        if sparse:
+            # Fixed-roll early weapons may have only one trait socket.
+            # Admit it only when all available plugs are trait-type definitions.
+            actual=[items.get(k,{}) for k in slotsets[2] if k in items]
+            if not actual or not all('trait' in x.get('itemTypeDisplayName','').casefold() for x in actual):
+                if h not in existing:results.append((name(d),h,'SKIP','legacy socket layout not confidently mapped','','',0))
+                continue
+            slotsets.append(set())
         # Elect a candidate to inherit only explicitly listed, exact-column recommendations.
         allowed=[]; names=[]; seenperks=set().union(*existing.get(h,set()))
         for i,slot in enumerate(SLOTS):
             rec=set(x.casefold() for x in row['live'][slot])
             if h in historic or h in observed:rec.update(x.casefold() for x in row['crossed'][slot])
+            if sparse and i==2:
+                rec.update(x.casefold() for x in row['live']['Perk 2'])
+                if h in historic or h in observed:rec.update(x.casefold() for x in row['crossed']['Perk 2'])
             p=slotsets[i] | observed.get(h,{}).get(i,set())
             valid={k for k in p if name(items.get(k,{})).casefold() in rec}
+            # DIM automatically matches enhanced perks against their normal hashes.
+            # Choose one exact-socket representative per perk name, prioritizing the normal trait.
+            byname=collections.defaultdict(list)
+            for k in valid:byname[name(items[k]).casefold()].append(k)
+            valid={min(ks,key=lambda k:('enhanced' in items[k].get('itemTypeDisplayName','').casefold(),k not in seenperks,int(k))) for ks in byname.values()}
             # Do not transfer an explicitly obsolete perk to a canonical current version.
             allowed.append(sorted(valid,key=int));names.append('; '.join(sorted({name(items[k]) for k in valid})))
         if not any(allowed):
             if h not in existing:results.append((name(d),h,'SKIP','no matching Aegis perks in exact sockets','','',0))
             continue
-        newperks=set().union(*map(set,allowed))-seenperks
+        knownnames={name(items.get(k,{})).casefold() for k in seenperks}
+        newperks={k for k in set().union(*map(set,allowed)) if name(items[k]).casefold() not in knownnames}
         if h in existing and not newperks:continue
         generated=[]
         for choice in itertools.product(*[[None,*p] for p in allowed]):
@@ -153,9 +182,9 @@ def main():
         # source note (masterwork and Aegis reasoning) remains intact; explicit legacy label.
         patch.append(f'// Legacy: {name(d)} | {head[1]} | Aegis {head[2]} | item {h}')
         for combo in generated:
-            patch.extend([f'//notes:Aegis {head[2]} — {len(combo)}/4 — MW: {suffix}\\nLegacy variant; ranking inherited from Aegis source, exact perk compatibility checked.',f'dimwishlist:item={h}&perks='+','.join(combo)])
+            patch.extend([f'//notes:Aegis {head[2]} — {len(combo)}/4 — MW: {suffix}\\nLegacy variant; Aegis rank inherited.',f'dimwishlist:item={h}&perks='+','.join(combo)])
         total+=len(generated)
-        results.append((name(d),h,'ADDED' if h not in existing else 'EXTENDED','exact socket and frame compatibility',' | '.join(names),'; '.join(sorted({name(items.get(k,{})) for k in newperks})),len(generated)))
+        results.append((name(d),h,'ADDED' if h not in existing else 'EXTENDED',('legacy single-trait layout; exact Aegis perk match' if sparse else 'exact socket and frame compatibility'),' | '.join(names),'; '.join(sorted({name(items.get(k,{})) for k in newperks})),len(generated)))
     if not total:raise RuntimeError('No validated new recommendations; refusing empty patch')
     # Require the two reported regressions to be addressed in the output before publication.
     out='\n'.join(['// Legacy expansion — additive, exact weapon hashes only',f'// Manifest: {version}',*patch])+'\n'
@@ -171,6 +200,7 @@ def main():
         w=csv.writer(f);w.writerow(['weapon','item_hash','status','reason','slot recommendations (barrel | mag | perk1 | perk2)','new perks','entries']);w.writerows(sorted(results,key=lambda r:(r[2],r[0],r[1])))
     final=original+(b'' if original.endswith(b'\n') else b'\n')+b'\n'+out.encode('utf-8')
     assert final.startswith(original)
+    if len(final)>95*1024*1024:raise RuntimeError(f'File exceeds safe GitHub size: {len(final)}')
     LIVE.write_bytes(final)
     assert LIVE.read_bytes()[:len(original)]==original
     print(f'PASS: {sum(map(len,existing.values()))} unique original match sets across {len(existing)} hashes preserved byte-for-byte; added {total} entries across {novel_hashes} newly covered and {covered_hashes} extended hashes.')
