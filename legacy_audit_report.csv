@@ -1,0 +1,594 @@
+weapon,item_hash,status,reason,slot recommendations (barrel | mag | perk1 | perk2),new perks,entries
+1000 Yard Stare,4164201232,ADDED,exact socket and frame compatibility,Fluted Barrel | Appended Mag |  | ,Appended Mag; Fluted Barrel,3
+21% Delirium,1600633250,ADDED,exact socket and frame compatibility, | Extended Mag | Overflow | Killing Tally,Extended Mag; Killing Tally; Overflow,7
+A Fine Memorial,3325778512,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Alloy Magazine; Extended Mag; High-Caliber Rounds | Auto-Loading Holster | ,Alloy Magazine; Arrowhead Brake; Auto-Loading Holster; Extended Mag; Fluted Barrel; High-Caliber Rounds,23
+Abide the Return,1644160541,ADDED,exact socket and frame compatibility,Jagged Edge; Tempered Edge | Heavy Guard; Swordmaster's Guard | Relentless Strikes | ,Heavy Guard; Jagged Edge; Relentless Strikes; Swordmaster's Guard; Tempered Edge,17
+Abide the Return,250721843,ADDED,exact socket and frame compatibility,Jagged Edge; Tempered Edge | Heavy Guard; Swordmaster's Guard | Relentless Strikes | ,Heavy Guard; Jagged Edge; Relentless Strikes; Swordmaster's Guard; Tempered Edge,17
+Abyss Defiant (Adept),3782662983,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | High-Caliber Rounds | Burning Ambition; Heal Clip | Incandescent,Arrowhead Brake; Burning Ambition; Fluted Barrel; Heal Clip; High-Caliber Rounds; Incandescent,35
+Abyssal Edge (Adept),2712683313,ADDED,exact socket and frame compatibility,Jagged Edge; Tempered Edge | Heavy Guard; Swordmaster's Guard | Flash Counter; Relentless Strikes; Slice | Elemental Honing; Redirection; Surrounded,Elemental Honing; Flash Counter; Heavy Guard; Jagged Edge; Redirection; Relentless Strikes; Slice; Surrounded; Swordmaster's Guard; Tempered Edge,143
+Abyssal Edge (Adept),3054597646,ADDED,exact socket and frame compatibility,Jagged Edge; Tempered Edge | Heavy Guard; Swordmaster's Guard | Flash Counter; Relentless Strikes; Slice | Elemental Honing; Redirection; Surrounded,Elemental Honing; Flash Counter; Heavy Guard; Jagged Edge; Redirection; Relentless Strikes; Slice; Surrounded; Swordmaster's Guard; Tempered Edge,143
+Acasia's Dejection (Adept),3493494807,ADDED,exact socket and frame compatibility,Fluted Barrel | Light Battery | Burning Ambition; Field Prep; Reconstruction | Chaos Reshaped; Detonator Beam; Incandescent,Burning Ambition; Chaos Reshaped; Detonator Beam; Field Prep; Fluted Barrel; Incandescent; Light Battery; Reconstruction,63
+Accrued Redemption,4095896073,ADDED,exact socket and frame compatibility,Elastic String | Compact Arrow Shaft |  | ,Compact Arrow Shaft; Elastic String,3
+Acosmic,413901114,ADDED,exact socket and frame compatibility,Quick Launch | Mini Frags; Spike Grenades | Clown Cartridge | Explosive Light,Clown Cartridge; Explosive Light; Mini Frags; Quick Launch; Spike Grenades,23
+Adamantite (Adept),3485029080,ADDED,exact socket and frame compatibility,Full Bore | Accurized Rounds | Reciprocity | Hatchling; Tear,Accurized Rounds; Full Bore; Hatchling; Reciprocity; Tear,23
+Adamantite (Adept),601574723,ADDED,exact socket and frame compatibility,Full Bore | Accurized Rounds | Reciprocity | Hatchling; Tear,Accurized Rounds; Full Bore; Hatchling; Reciprocity; Tear,23
+Adhortative,1167153950,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Alloy Magazine; High-Caliber Rounds |  | ,Alloy Magazine; Arrowhead Brake; Fluted Barrel; High-Caliber Rounds,8
+Adjudicator,1013434963,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Alloy Magazine |  | Kinetic Tremors,Alloy Magazine; Arrowhead Brake; Fluted Barrel; Kinetic Tremors,11
+Afterlight (Adept),3953163559,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Accelerated Coils | Discord | Destabilizing Rounds,Accelerated Coils; Arrowhead Brake; Destabilizing Rounds; Discord; Fluted Barrel,23
+Afterlight (Adept),861521336,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Accelerated Coils | Discord | Destabilizing Rounds,Accelerated Coils; Arrowhead Brake; Destabilizing Rounds; Discord; Fluted Barrel,23
+Age-Old Bond,601592879,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Alloy Magazine |  | ,Alloy Magazine; Arrowhead Brake; Fluted Barrel,5
+Aisha's Care (Adept),3332125295,ADDED,exact socket and frame compatibility,Fluted Barrel | Alloy Magazine; High-Caliber Rounds | Slice | Hatchling,Alloy Magazine; Fluted Barrel; Hatchling; High-Caliber Rounds; Slice,23
+Aisha's Embrace,2638190703,ADDED,exact socket and frame compatibility,Fluted Barrel | Alloy Magazine | Shoot to Loot | ,Alloy Magazine; Fluted Barrel; Shoot to Loot,7
+Aisha's Embrace (Adept),3245493570,ADDED,exact socket and frame compatibility,Fluted Barrel | Alloy Magazine | Shoot to Loot | ,Alloy Magazine; Fluted Barrel; Shoot to Loot,7
+Albedo Wing,2680976411,ADDED,exact socket and frame compatibility,Auxiliary Reserves | Alloy Magazine; Swap Mag | Grave Robber | Close to Melee; Demolitionist; Lead from Gold,Alloy Magazine; Auxiliary Reserves; Close to Melee; Demolitionist; Grave Robber; Lead from Gold; Swap Mag,47
+Anamnesis (Adept),1536325168,ADDED,exact socket and frame compatibility,Elastic String | Compact Arrow Shaft | Dragonfly; Repulsor Brace | Demoralize; Destabilizing Rounds; Sword Logic,Compact Arrow Shaft; Demoralize; Destabilizing Rounds; Dragonfly; Elastic String; Repulsor Brace; Sword Logic,47
+Anamnesis (Adept),3949253499,ADDED,exact socket and frame compatibility,Elastic String | Compact Arrow Shaft | Dragonfly; Repulsor Brace | Demoralize; Destabilizing Rounds; Sword Logic,Compact Arrow Shaft; Demoralize; Destabilizing Rounds; Dragonfly; Elastic String; Repulsor Brace; Sword Logic,47
+Apex Predator,2545083870,ADDED,exact socket and frame compatibility,Quick Launch | Impact Casing |  | ,Impact Casing; Quick Launch,3
+Apostate,2164448701,ADDED,exact socket and frame compatibility,Fluted Barrel | Tactical Mag | Lead from Gold | Explosive Payload,Explosive Payload; Fluted Barrel; Lead from Gold; Tactical Mag,15
+Arc Logic,2723909519,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Alloy Magazine |  | ,Alloy Magazine; Arrowhead Brake; Fluted Barrel,5
+Arcane Embrace,3649985571,ADDED,exact socket and frame compatibility,Fluted Barrel | Appended Mag | Fourth Time's the Charm; Grave Robber | Surrounded,Appended Mag; Fluted Barrel; Fourth Time's the Charm; Grave Robber; Surrounded,23
+Arctic Haze,20935540,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Alloy Magazine |  | ,Alloy Magazine; Arrowhead Brake; Fluted Barrel,5
+Ascendancy,725408022,ADDED,exact socket and frame compatibility,Quick Launch | Impact Casing |  | ,Impact Casing; Quick Launch,3
+Astral Horizon,1697682876,ADDED,exact socket and frame compatibility,Barrel Shroud | Assault Mag | Lead from Gold | One-Two Punch,Assault Mag; Barrel Shroud; Lead from Gold; One-Two Punch,15
+Astral Horizon,2653171213,ADDED,exact socket and frame compatibility,Barrel Shroud | Assault Mag |  | One-Two Punch; Vorpal Weapon,Assault Mag; Barrel Shroud; One-Two Punch; Vorpal Weapon,11
+Astral Horizon (Adept),532746994,ADDED,exact socket and frame compatibility,Barrel Shroud | Assault Mag | Lead from Gold | One-Two Punch,Assault Mag; Barrel Shroud; Lead from Gold; One-Two Punch,15
+Astral Horizon (Adept),854379020,ADDED,exact socket and frame compatibility,Barrel Shroud | Assault Mag |  | One-Two Punch; Vorpal Weapon,Assault Mag; Barrel Shroud; One-Two Punch; Vorpal Weapon,11
+Avalanche,4220529694,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Alloy Magazine; Extended Mag; High-Caliber Rounds | Auto-Loading Holster; Rewind Rounds | Incandescent,Alloy Magazine; Arrowhead Brake; Auto-Loading Holster; Extended Mag; Fluted Barrel; High-Caliber Rounds; Incandescent; Rewind Rounds,71
+Avalanche,495940989,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Alloy Magazine; Extended Mag; High-Caliber Rounds | Auto-Loading Holster | Incandescent,Alloy Magazine; Arrowhead Brake; Auto-Loading Holster; Extended Mag; Fluted Barrel; High-Caliber Rounds; Incandescent,47
+Avalanche,66875353,ADDED,exact socket and frame compatibility, | Alloy Magazine; Extended Mag; High-Caliber Rounds | Auto-Loading Holster | ,Alloy Magazine; Auto-Loading Holster; Extended Mag; High-Caliber Rounds,7
+Bad Omens,991314988,ADDED,exact socket and frame compatibility,Quick Launch | Alloy Casing | Auto-Loading Holster | Cluster Bomb,Alloy Casing; Auto-Loading Holster; Cluster Bomb; Quick Launch,15
+Bane of Sorrow,1496419775,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Alloy Magazine; High-Caliber Rounds |  | ,Alloy Magazine; Arrowhead Brake; Fluted Barrel; High-Caliber Rounds,8
+Basso Ostinato,2573900604,ADDED,exact socket and frame compatibility,Barrel Shroud | Tactical Mag | Grave Robber | One-Two Punch; Trench Barrel,Barrel Shroud; Grave Robber; One-Two Punch; Tactical Mag; Trench Barrel,23
+Battle Scar,2099894368,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Alloy Magazine | Shoot to Loot | Kinetic Tremors,Alloy Magazine; Arrowhead Brake; Fluted Barrel; Kinetic Tremors; Shoot to Loot,23
+Belisarius-D,2313726158,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Alloy Magazine; High-Caliber Rounds | Slice | Hatchling,Alloy Magazine; Arrowhead Brake; Fluted Barrel; Hatchling; High-Caliber Rounds; Slice,35
+Bellowing Giant,2186258845,ADDED,exact socket and frame compatibility,Quick Launch | Impact Casing |  | ,Impact Casing; Quick Launch,3
+Bite of the Fox,3169616514,ADDED,exact socket and frame compatibility,Fluted Barrel | Tactical Mag |  | ,Fluted Barrel; Tactical Mag,3
+Biting Winds,1621657423,ADDED,exact socket and frame compatibility,Elastic String | Compact Arrow Shaft |  | ,Compact Arrow Shaft; Elastic String,3
+Blasphemer,2782847179,ADDED,exact socket and frame compatibility,Fluted Barrel | Assault Mag | Fourth Time's the Charm | ,Assault Mag; Fluted Barrel; Fourth Time's the Charm,7
+Blast Furnace,2372514508,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Alloy Magazine | Kinetic Tremors | Firefly,Alloy Magazine; Arrowhead Brake; Firefly; Fluted Barrel; Kinetic Tremors,23
+Blast Furnace,2533990645,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Alloy Magazine | Kinetic Tremors | Firefly,Alloy Magazine; Arrowhead Brake; Firefly; Fluted Barrel; Kinetic Tremors,23
+Blast Furnace,3843477312,ADDED,exact socket and frame compatibility, | Alloy Magazine |  | ,Alloy Magazine,1
+Bonechiller,4037745684,ADDED,exact socket and frame compatibility,Fluted Barrel | Assault Mag | Auto-Loading Holster; Lead from Gold; Triple Tap | ,Assault Mag; Auto-Loading Holster; Fluted Barrel; Lead from Gold; Triple Tap,15
+Brass Attacks,2121785039,ADDED,exact socket and frame compatibility,Fluted Barrel | Alloy Magazine; High-Caliber Rounds |  | Rampage,Alloy Magazine; Fluted Barrel; High-Caliber Rounds; Rampage,11
+BrayTech Osprey (Adept),1064132738,ADDED,exact socket and frame compatibility,Quick Launch | Impact Casing | Auto-Loading Holster; Cluster Bomb; Field Prep | Bipod; Lasting Impression,Auto-Loading Holster; Bipod; Cluster Bomb; Field Prep; Impact Casing; Lasting Impression; Quick Launch,47
+BrayTech Werewolf,2869466318,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Alloy Magazine; High-Caliber Rounds | Pugilist | ,Alloy Magazine; Arrowhead Brake; Fluted Barrel; High-Caliber Rounds; Pugilist,17
+BrayTech Werewolf,528834068,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Alloy Magazine; High-Caliber Rounds |  | ,Alloy Magazine; Arrowhead Brake; Fluted Barrel; High-Caliber Rounds,8
+Briar's Contempt (Adept),2890082420,ADDED,exact socket and frame compatibility,Arrowhead Brake | Enhanced Battery | Rewind Rounds | Aggregate Charge; Chaos Reshaped; Surrounded,Aggregate Charge; Arrowhead Brake; Chaos Reshaped; Enhanced Battery; Rewind Rounds; Surrounded,31
+Burden of Guilt,933455006,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Accelerated Coils |  | Chill Clip,Accelerated Coils; Arrowhead Brake; Chill Clip; Fluted Barrel,11
+Burden of Guilt (Adept),2002522739,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Accelerated Coils |  | Chill Clip,Accelerated Coils; Arrowhead Brake; Chill Clip; Fluted Barrel,11
+Buzzard,805677041,ADDED,exact socket and frame compatibility, | Alloy Magazine |  | ,Alloy Magazine,1
+Buzzard (Adept),927835311,ADDED,exact socket and frame compatibility,Fluted Barrel | Alloy Magazine; High-Caliber Rounds | Compulsive Reloader; Overflow | Kinetic Tremors,Alloy Magazine; Compulsive Reloader; Fluted Barrel; High-Caliber Rounds; Kinetic Tremors; Overflow,35
+Bygones,2199554524,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Alloy Magazine; High-Caliber Rounds | Attrition Orbs; Shoot to Loot | Kinetic Tremors,Alloy Magazine; Arrowhead Brake; Attrition Orbs; Fluted Barrel; High-Caliber Rounds; Kinetic Tremors; Shoot to Loot,53
+Bygones,2712244741,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Alloy Magazine; High-Caliber Rounds |  | ,Alloy Magazine; Arrowhead Brake; Fluted Barrel; High-Caliber Rounds,8
+CALUS Mini-Tool,174192097,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Alloy Magazine | Threat Detector | ,Alloy Magazine; Arrowhead Brake; Fluted Barrel; Threat Detector,11
+Canis Major,2066434718,ADDED,exact socket and frame compatibility,Quick Launch | Mini Frags; Spike Grenades |  | Chain Reaction,Chain Reaction; Mini Frags; Quick Launch; Spike Grenades,11
+Cartesian Coordinate,2481881293,ADDED,exact socket and frame compatibility, | Accelerated Coils |  | ,Accelerated Coils,1
+Cataclysmic (Adept),2886339027,ADDED,exact socket and frame compatibility,Fluted Barrel | Enhanced Battery | Fourth Time's the Charm | Aggregate Charge; Bait and Switch; Elemental Honing,Aggregate Charge; Bait and Switch; Elemental Honing; Enhanced Battery; Fluted Barrel; Fourth Time's the Charm,31
+Cataphract GL3,2738601016,ADDED,exact socket and frame compatibility,Quick Launch | Spike Grenades | Envious Assassin | Bait and Switch; Chain Reaction; Explosive Light,Bait and Switch; Chain Reaction; Envious Assassin; Explosive Light; Quick Launch; Spike Grenades,31
+Cataphract GL3 (Adept),874623537,ADDED,exact socket and frame compatibility,Quick Launch | Spike Grenades | Envious Assassin | Bait and Switch; Chain Reaction; Explosive Light,Bait and Switch; Chain Reaction; Envious Assassin; Explosive Light; Quick Launch; Spike Grenades,31
+Chain of Command,3105930175,ADDED,exact socket and frame compatibility,Arrowhead Brake | High-Caliber Rounds |  | Demolitionist,Arrowhead Brake; Demolitionist; High-Caliber Rounds,7
+Chivalric Fire,3438139008,ADDED,exact socket and frame compatibility,Tempered Edge |  | Relentless Strikes; Repulsor Brace | Attrition Orbs,Attrition Orbs; Relentless Strikes; Repulsor Brace; Tempered Edge,11
+Chroma Rush,1119734784,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Alloy Magazine |  | ,Alloy Magazine; Arrowhead Brake; Fluted Barrel,5
+Chroma Rush,2598420927,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Alloy Magazine |  | Kinetic Tremors,Alloy Magazine; Arrowhead Brake; Fluted Barrel; Kinetic Tremors,11
+Circular Logic,2187717691,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Alloy Magazine; Extended Mag; High-Caliber Rounds |  | Hatchling,Alloy Magazine; Arrowhead Brake; Extended Mag; Fluted Barrel; Hatchling; High-Caliber Rounds,23
+Claws of the Wolf,1280933460,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Alloy Magazine; High-Caliber Rounds |  | Rampage,Alloy Magazine; Arrowhead Brake; Fluted Barrel; High-Caliber Rounds; Rampage,17
+Cold Denial,1216130969,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Alloy Magazine; High-Caliber Rounds |  | Swashbuckler,Alloy Magazine; Arrowhead Brake; Fluted Barrel; High-Caliber Rounds; Swashbuckler,17
+Cold Front,1506719573,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Alloy Magazine |  | Rampage,Alloy Magazine; Arrowhead Brake; Fluted Barrel; Rampage,11
+Cold Front,2814093983,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Alloy Magazine |  | Rampage,Alloy Magazine; Arrowhead Brake; Fluted Barrel; Rampage,11
+Compass Rose,233896077,ADDED,exact socket and frame compatibility,Barrel Shroud | Assault Mag | Grave Robber | Trench Barrel,Assault Mag; Barrel Shroud; Grave Robber; Trench Barrel,15
+Compass Rose,2591111628,ADDED,exact socket and frame compatibility,Barrel Shroud | Assault Mag |  | Trench Barrel,Assault Mag; Barrel Shroud; Trench Barrel,7
+Coriolis Force,3512349612,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Accelerated Coils |  | ,Accelerated Coils; Arrowhead Brake; Fluted Barrel,5
+Crimil's Dagger,198854575,ADDED,exact socket and frame compatibility,Fluted Barrel | Alloy Magazine |  | Explosive Payload,Alloy Magazine; Explosive Payload; Fluted Barrel,7
+Crimil's Dagger,4292849692,ADDED,exact socket and frame compatibility, | Alloy Magazine |  | Explosive Payload,Alloy Magazine; Explosive Payload,3
+Critical Anomaly (Adept),172461430,ADDED,exact socket and frame compatibility,Fluted Barrel | Tactical Mag | Chill Clip; Rampage | Chaos Reshaped; Mega Kill Clip,Chaos Reshaped; Chill Clip; Fluted Barrel; Mega Kill Clip; Rampage; Tactical Mag,35
+Crowning Duologue,3256453690,ADDED,exact socket and frame compatibility,Quick Launch | Impact Casing | Auto-Loading Holster | ,Auto-Loading Holster; Impact Casing; Quick Launch,7
+Cruel Mercy (Adept),2347178967,ADDED,exact socket and frame compatibility,Fluted Barrel | Alloy Magazine; High-Caliber Rounds | Dragonfly | Rolling Storm,Alloy Magazine; Dragonfly; Fluted Barrel; High-Caliber Rounds; Rolling Storm,23
+Cry Mutiny,616582330,ADDED,exact socket and frame compatibility, |  | Demolitionist; Incandescent | ,Demolitionist; Incandescent,2
+Cynosure,694275488,ADDED,exact socket and frame compatibility,Quick Launch | Impact Casing | Envious Arsenal; Reconstruction | Bipod,Bipod; Envious Arsenal; Impact Casing; Quick Launch; Reconstruction,23
+D.F.A.,575830664,ADDED,exact socket and frame compatibility,Fluted Barrel | Alloy Magazine |  | ,Alloy Magazine; Fluted Barrel,3
+D.F.A. (Adept),2006308129,ADDED,exact socket and frame compatibility,Fluted Barrel | Alloy Magazine |  | ,Alloy Magazine; Fluted Barrel,3
+Darkest Before,435821040,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Alloy Magazine; High-Caliber Rounds | Heal Clip | Incandescent,Alloy Magazine; Arrowhead Brake; Fluted Barrel; Heal Clip; High-Caliber Rounds; Incandescent,35
+Deadlock,2035738085,ADDED,exact socket and frame compatibility,Barrel Shroud | Assault Mag |  | One-Two Punch,Assault Mag; Barrel Shroud; One-Two Punch,7
+Death Adder,2742490609,ADDED,exact socket and frame compatibility,Fluted Barrel | Alloy Magazine |  | ,Alloy Magazine; Fluted Barrel,3
+Defiance of Yasmin (Harrowed),3503019618,ADDED,exact socket and frame compatibility,Fluted Barrel | Tactical Mag | Lead from Gold; Rewind Rounds; Shoot to Loot | Aggregate Charge; All-Star,Aggregate Charge; All-Star; Fluted Barrel; Lead from Gold; Rewind Rounds; Shoot to Loot; Tactical Mag,47
+Deliverance (Adept),2943293195,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Accelerated Coils | Crystalline Corpsebloom; Demolitionist | Chain Reaction; Chill Clip,Accelerated Coils; Arrowhead Brake; Chain Reaction; Chill Clip; Crystalline Corpsebloom; Demolitionist; Fluted Barrel,53
+Division (Adept),2501377328,ADDED,exact socket and frame compatibility,Fluted Barrel | Alloy Magazine | Eddy Current | Voltshot,Alloy Magazine; Eddy Current; Fluted Barrel; Voltshot,15
+Division (Adept),3734001727,ADDED,exact socket and frame compatibility,Fluted Barrel | Alloy Magazine | Eddy Current | Voltshot,Alloy Magazine; Eddy Current; Fluted Barrel; Voltshot,15
+Doom of Chelchis (Harrowed),1184692845,ADDED,exact socket and frame compatibility,Fluted Barrel | Alloy Magazine | Demoralize; Destabilizing Rounds; Firefly | Meganeura; Repulsor Brace; Withering Gaze,Alloy Magazine; Demoralize; Destabilizing Rounds; Firefly; Fluted Barrel; Meganeura; Repulsor Brace; Withering Gaze,63
+Doomsday,736901634,ADDED,exact socket and frame compatibility,Quick Launch | Spike Grenades |  | ,Quick Launch; Spike Grenades,3
+Dragoncult Sickle,3668817296,ADDED,exact socket and frame compatibility,Tempered Edge | Heavy Guard; Swordmaster's Guard | Slice | Attrition Orbs; Chain Reaction; Surrounded,Attrition Orbs; Chain Reaction; Heavy Guard; Slice; Surrounded; Swordmaster's Guard; Tempered Edge,47
+Drang (Baroque),79075821,ADDED,exact socket and frame compatibility,Fluted Barrel | Alloy Magazine |  | ,Alloy Magazine; Fluted Barrel,3
+Dream Breaker,2931957300,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Accelerated Coils |  | ,Accelerated Coils; Arrowhead Brake; Fluted Barrel,5
+Duty Bound,435216110,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Alloy Magazine |  | Rampage,Alloy Magazine; Arrowhead Brake; Fluted Barrel; Rampage,11
+Duty Bound (Adept),1135050595,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Alloy Magazine |  | Rampage,Alloy Magazine; Arrowhead Brake; Fluted Barrel; Rampage,11
+Ecliptic Distaff,3001205424,ADDED,exact socket and frame compatibility, | Alloy Magazine | Immovable Object | Close to Melee,Alloy Magazine; Close to Melee; Immovable Object,7
+Edge Transit,218335759,ADDED,exact socket and frame compatibility,Quick Launch | Spike Grenades; Sticky Grenades |  | ,Quick Launch; Spike Grenades; Sticky Grenades,5
+Edge Transit,2228325504,ADDED,exact socket and frame compatibility,Quick Launch | Spike Grenades; Sticky Grenades | Cascade Point; Chain Reaction | Bait and Switch; Explosive Light,Bait and Switch; Cascade Point; Chain Reaction; Explosive Light; Quick Launch; Spike Grenades; Sticky Grenades,53
+Edge Transit,568611923,ADDED,exact socket and frame compatibility,Quick Launch | Spike Grenades; Sticky Grenades | Cascade Point; Chain Reaction | Bait and Switch; Explosive Light,Bait and Switch; Cascade Point; Chain Reaction; Explosive Light; Quick Launch; Spike Grenades; Sticky Grenades,53
+Elsie's Rifle,2372514509,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Alloy Magazine; High-Caliber Rounds | Repulsor Brace | Desperate Measures; Destabilizing Rounds,Alloy Magazine; Arrowhead Brake; Desperate Measures; Destabilizing Rounds; Fluted Barrel; High-Caliber Rounds; Repulsor Brace,53
+Elsie's Rifle,3851176026,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Alloy Magazine; High-Caliber Rounds | Repulsor Brace | Desperate Measures; Destabilizing Rounds,Alloy Magazine; Arrowhead Brake; Desperate Measures; Destabilizing Rounds; Fluted Barrel; High-Caliber Rounds; Repulsor Brace,53
+Epochal Integration,1123421440,ADDED,exact socket and frame compatibility, |  |  | Incandescent,Incandescent,1
+Every Waking Moment,4277547616,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Alloy Magazine; High-Caliber Rounds |  | ,Alloy Magazine; Arrowhead Brake; Fluted Barrel; High-Caliber Rounds,8
+Exalted Truth,3102421004,ADDED,exact socket and frame compatibility,Fluted Barrel | Alloy Magazine |  | Repulsor Brace,Alloy Magazine; Fluted Barrel; Repulsor Brace,7
+Exalted Truth,548809020,ADDED,exact socket and frame compatibility,Fluted Barrel | Alloy Magazine |  | Repulsor Brace,Alloy Magazine; Fluted Barrel; Repulsor Brace,7
+Exalted Truth (Adept),1201528146,ADDED,exact socket and frame compatibility,Fluted Barrel | Alloy Magazine | Destabilizing Rounds; Withering Gaze | Repulsor Brace,Alloy Magazine; Destabilizing Rounds; Fluted Barrel; Repulsor Brace; Withering Gaze,23
+Exalted Truth (Adept),1705843397,ADDED,exact socket and frame compatibility,Fluted Barrel | Alloy Magazine |  | Repulsor Brace,Alloy Magazine; Fluted Barrel; Repulsor Brace,7
+Exalted Truth (Adept),3920882229,ADDED,exact socket and frame compatibility,Fluted Barrel | Alloy Magazine |  | Repulsor Brace,Alloy Magazine; Fluted Barrel; Repulsor Brace,7
+Eyasluna,235827225,ADDED,exact socket and frame compatibility, | Alloy Magazine; High-Caliber Rounds |  | Headstone,Alloy Magazine; Headstone; High-Caliber Rounds,5
+Eye of Sol,1401300690,ADDED,exact socket and frame compatibility,Fluted Barrel | Appended Mag |  | ,Appended Mag; Fluted Barrel,3
+Eye of Sol,3164743584,ADDED,exact socket and frame compatibility,Fluted Barrel | Appended Mag |  | ,Appended Mag; Fluted Barrel,3
+Eye of Sol,627188188,ADDED,exact socket and frame compatibility,Fluted Barrel | Appended Mag |  | ,Appended Mag; Fluted Barrel,3
+Eye of Sol (Adept),1321626661,ADDED,exact socket and frame compatibility,Fluted Barrel | Appended Mag |  | ,Appended Mag; Fluted Barrel,3
+Eye of Sol (Adept),2059255495,ADDED,exact socket and frame compatibility,Fluted Barrel | Appended Mag |  | ,Appended Mag; Fluted Barrel,3
+Eye of Sol (Adept),3637570176,ADDED,exact socket and frame compatibility,Fluted Barrel | Appended Mag |  | ,Appended Mag; Fluted Barrel,3
+Eyes Unveiled,615373993,ADDED,exact socket and frame compatibility,Fluted Barrel | Enhanced Battery |  | Chain Reaction,Chain Reaction; Enhanced Battery; Fluted Barrel,7
+Eyes Unveiled,727781522,ADDED,exact socket and frame compatibility,Fluted Barrel | Enhanced Battery |  | Chain Reaction,Chain Reaction; Enhanced Battery; Fluted Barrel,7
+Eyes Unveiled (Adept),282549639,ADDED,exact socket and frame compatibility,Fluted Barrel | Enhanced Battery |  | Chain Reaction,Chain Reaction; Enhanced Battery; Fluted Barrel,7
+Eyes Unveiled (Adept),4173311704,ADDED,exact socket and frame compatibility,Fluted Barrel | Enhanced Battery |  | Chain Reaction,Chain Reaction; Enhanced Battery; Fluted Barrel,7
+Fair Judgment,4176873718,ADDED,exact socket and frame compatibility, |  | Rimestealer | Headstone,Headstone; Rimestealer,3
+Fang of Ir Yût (Adept),128782990,ADDED,exact socket and frame compatibility,Fluted Barrel | Alloy Magazine; High-Caliber Rounds | Shoot to Loot; Slice; Tear | Hatchling; Meganeura,Alloy Magazine; Fluted Barrel; Hatchling; High-Caliber Rounds; Meganeura; Shoot to Loot; Slice; Tear,71
+Fatebringer,2171478765,ADDED,exact socket and frame compatibility,Fluted Barrel | Alloy Magazine | Explosive Payload | Firefly,Alloy Magazine; Explosive Payload; Firefly; Fluted Barrel,15
+Fatebringer (Timelost),1216319404,ADDED,exact socket and frame compatibility,Fluted Barrel | Alloy Magazine | Explosive Payload | Firefly,Alloy Magazine; Explosive Payload; Firefly; Fluted Barrel,15
+Fixed Odds,1642384931,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Alloy Magazine | Field Prep | ,Alloy Magazine; Arrowhead Brake; Field Prep; Fluted Barrel,11
+Forgiveness,2345794502,ADDED,exact socket and frame compatibility,Fluted Barrel | Alloy Magazine; High-Caliber Rounds |  | ,Alloy Magazine; Fluted Barrel; High-Caliber Rounds,5
+Forgiveness (Adept),2405619467,ADDED,exact socket and frame compatibility,Fluted Barrel | Alloy Magazine; High-Caliber Rounds |  | ,Alloy Magazine; Fluted Barrel; High-Caliber Rounds,5
+Forthcoming Deviance (Adept),3123651616,ADDED,exact socket and frame compatibility,Auxiliary Reserves | Alloy Magazine; Swap Mag | Disruption Break; Reconstruction; Repulsor Brace | Chaos Reshaped; Close to Melee; Destabilizing Rounds,Alloy Magazine; Auxiliary Reserves; Chaos Reshaped; Close to Melee; Destabilizing Rounds; Disruption Break; Reconstruction; Repulsor Brace; Swap Mag,95
+Fortunate Star,2326578623,ADDED,exact socket and frame compatibility,Elastic String | Compact Arrow Shaft | Repulsor Brace | Archer's Gambit; Destabilizing Rounds,Archer's Gambit; Compact Arrow Shaft; Destabilizing Rounds; Elastic String; Repulsor Brace,23
+Found Verdict,3197270240,ADDED,exact socket and frame compatibility,Barrel Shroud | Assault Mag | Rewind Rounds | One-Two Punch,Assault Mag; Barrel Shroud; One-Two Punch; Rewind Rounds,15
+Found Verdict (Timelost),631439337,ADDED,exact socket and frame compatibility,Barrel Shroud | Assault Mag | Rewind Rounds | One-Two Punch,Assault Mag; Barrel Shroud; One-Two Punch; Rewind Rounds,15
+Fractethyst,3184681056,ADDED,exact socket and frame compatibility,Barrel Shroud | Assault Mag | Lead from Gold | Trench Barrel,Assault Mag; Barrel Shroud; Lead from Gold; Trench Barrel,15
+Frozen Orbit,3473290087,ADDED,exact socket and frame compatibility,Fluted Barrel | Tactical Mag | Lead from Gold; Triple Tap | ,Fluted Barrel; Lead from Gold; Tactical Mag; Triple Tap,11
+Glacioclasm,1030895163,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Accelerated Coils |  | ,Accelerated Coils; Arrowhead Brake; Fluted Barrel,5
+Glacioclasm,2728851518,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Accelerated Coils | Overflow | Controlled Burst,Accelerated Coils; Arrowhead Brake; Controlled Burst; Fluted Barrel; Overflow,23
+Glacioclasm,3573686365,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Accelerated Coils |  | ,Accelerated Coils; Arrowhead Brake; Fluted Barrel,5
+Gnawing Hunger,821154603,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Alloy Magazine |  | ,Alloy Magazine; Arrowhead Brake; Fluted Barrel,5
+Gridskipper,1621558458,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Alloy Magazine; High-Caliber Rounds |  | ,Alloy Magazine; Arrowhead Brake; Fluted Barrel; High-Caliber Rounds,8
+Gridskipper,3433930495,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Alloy Magazine; High-Caliber Rounds | Repulsor Brace | Desperate Measures; Destabilizing Rounds,Alloy Magazine; Arrowhead Brake; Desperate Measures; Destabilizing Rounds; Fluted Barrel; High-Caliber Rounds; Repulsor Brace,53
+Hammerhead,1896309757,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Alloy Magazine; Extended Mag; High-Caliber Rounds | Destabilizing Rounds; Rampage | Desperate Measures,Alloy Magazine; Arrowhead Brake; Desperate Measures; Destabilizing Rounds; Extended Mag; Fluted Barrel; High-Caliber Rounds; Rampage,71
+Hammerhead,211732170,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Alloy Magazine; Extended Mag; High-Caliber Rounds | Destabilizing Rounds; Rampage | Desperate Measures,Alloy Magazine; Arrowhead Brake; Desperate Measures; Destabilizing Rounds; Extended Mag; Fluted Barrel; High-Caliber Rounds; Rampage,71
+Hammerhead,603242241,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Alloy Magazine; Extended Mag; High-Caliber Rounds |  | ,Alloy Magazine; Arrowhead Brake; Extended Mag; Fluted Barrel; High-Caliber Rounds,11
+Heretic,3067821200,ADDED,exact socket and frame compatibility,Quick Launch | Impact Casing |  | ,Impact Casing; Quick Launch,3
+Hezen Vengeance,4050645223,ADDED,exact socket and frame compatibility,Quick Launch | Impact Casing | Overflow | ,Impact Casing; Overflow; Quick Launch,7
+Hezen Vengeance (Timelost),1921159786,ADDED,exact socket and frame compatibility,Quick Launch | Impact Casing | Overflow | ,Impact Casing; Overflow; Quick Launch,7
+Hollow Words,607191995,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Accelerated Coils | Lead from Gold | ,Accelerated Coils; Arrowhead Brake; Fluted Barrel; Lead from Gold,11
+Horror's Least,1071542914,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Alloy Magazine |  | ,Alloy Magazine; Arrowhead Brake; Fluted Barrel,5
+Horror's Least,216983039,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Alloy Magazine |  | ,Alloy Magazine; Arrowhead Brake; Fluted Barrel,5
+Horror's Least (Adept),1924276978,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Alloy Magazine |  | ,Alloy Magazine; Arrowhead Brake; Fluted Barrel,5
+Hullabaloo,657927352,ADDED,exact socket and frame compatibility,Quick Launch | High-Velocity Rounds | Envious Assassin; Field Prep | Chain Reaction; Golden Tricorn; One for All,Chain Reaction; Envious Assassin; Field Prep; Golden Tricorn; High-Velocity Rounds; One for All; Quick Launch,47
+Hung Jury SR4,1453235079,ADDED,exact socket and frame compatibility,Fluted Barrel | Alloy Magazine | Kinetic Tremors; Shoot to Loot | Explosive Payload; Firefly,Alloy Magazine; Explosive Payload; Firefly; Fluted Barrel; Kinetic Tremors; Shoot to Loot,35
+Hung Jury SR4,205225492,ADDED,exact socket and frame compatibility,Fluted Barrel | Alloy Magazine | Kinetic Tremors; Shoot to Loot | Explosive Payload; Firefly,Alloy Magazine; Explosive Payload; Firefly; Fluted Barrel; Kinetic Tremors; Shoot to Loot,35
+Hung Jury SR4,3832743906,ADDED,exact socket and frame compatibility,Fluted Barrel | Alloy Magazine | Shoot to Loot | Firefly,Alloy Magazine; Firefly; Fluted Barrel; Shoot to Loot,15
+Hung Jury SR4,4281371574,ADDED,exact socket and frame compatibility,Fluted Barrel | Alloy Magazine |  | Explosive Payload; Firefly,Alloy Magazine; Explosive Payload; Firefly; Fluted Barrel,11
+Hung Jury SR4,772231794,ADDED,exact socket and frame compatibility,Fluted Barrel | Alloy Magazine | Shoot to Loot | Explosive Payload; Firefly,Alloy Magazine; Explosive Payload; Firefly; Fluted Barrel; Shoot to Loot,23
+Hung Jury SR4 (Adept),2883684343,ADDED,exact socket and frame compatibility,Fluted Barrel | Alloy Magazine | Shoot to Loot | Firefly,Alloy Magazine; Firefly; Fluted Barrel; Shoot to Loot,15
+Hung Jury SR4 (Adept),4074251943,ADDED,exact socket and frame compatibility,Fluted Barrel | Alloy Magazine | Shoot to Loot | Explosive Payload; Firefly,Alloy Magazine; Explosive Payload; Firefly; Fluted Barrel; Shoot to Loot,23
+Hung Jury SR4 (Adept),681067419,ADDED,exact socket and frame compatibility,Fluted Barrel | Alloy Magazine |  | Explosive Payload; Firefly,Alloy Magazine; Explosive Payload; Firefly; Fluted Barrel,11
+Hush,1584643826,ADDED,exact socket and frame compatibility, |  |  | Archer's Gambit,Archer's Gambit,1
+Hush,3962575203,ADDED,exact socket and frame compatibility,Elastic String | Compact Arrow Shaft |  | Archer's Gambit; Incandescent,Archer's Gambit; Compact Arrow Shaft; Elastic String; Incandescent,11
+Igneous Hammer,1973107014,ADDED,exact socket and frame compatibility,Fluted Barrel | Alloy Magazine; High-Caliber Rounds | Heal Clip | Incandescent,Alloy Magazine; Fluted Barrel; Heal Clip; High-Caliber Rounds; Incandescent,23
+Igneous Hammer,2351180975,ADDED,exact socket and frame compatibility,Fluted Barrel | Alloy Magazine; High-Caliber Rounds |  | ,Alloy Magazine; Fluted Barrel; High-Caliber Rounds,5
+Igneous Hammer (Adept),2314610827,ADDED,exact socket and frame compatibility,Fluted Barrel | Alloy Magazine; High-Caliber Rounds | Heal Clip | Incandescent,Alloy Magazine; Fluted Barrel; Heal Clip; High-Caliber Rounds; Incandescent,23
+Igneous Hammer (Adept),2527666306,ADDED,exact socket and frame compatibility,Fluted Barrel | Alloy Magazine; High-Caliber Rounds |  | ,Alloy Magazine; Fluted Barrel; High-Caliber Rounds,5
+Imminence (Adept),3951511045,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Alloy Magazine | Slice; Tear | Chaos Reshaped; Firefly; Hatchling,Alloy Magazine; Arrowhead Brake; Chaos Reshaped; Firefly; Fluted Barrel; Hatchling; Slice; Tear,71
+Imperative,2314999489,ADDED,exact socket and frame compatibility,Fluted Barrel | Alloy Magazine |  | ,Alloy Magazine; Fluted Barrel,3
+Imperial Decree,2919334548,ADDED,exact socket and frame compatibility,Barrel Shroud | Assault Mag |  | Trench Barrel,Assault Mag; Barrel Shroud; Trench Barrel,7
+Incisor (Adept),2421180981,ADDED,exact socket and frame compatibility,Fluted Barrel | Light Battery | Slice | Attrition Orbs; Hatchling,Attrition Orbs; Fluted Barrel; Hatchling; Light Battery; Slice,23
+Incisor (Adept),2839600459,ADDED,exact socket and frame compatibility,Fluted Barrel | Light Battery | Slice | Attrition Orbs; Hatchling,Attrition Orbs; Fluted Barrel; Hatchling; Light Battery; Slice,23
+Indebted Kindness,3381450498,ADDED,exact socket and frame compatibility,Quick Launch; Volatile Launch | Tactical Mag |  | Attrition Orbs; Voltshot,Attrition Orbs; Quick Launch; Tactical Mag; Volatile Launch; Voltshot,17
+Infinite Paths 8,3233390913,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Alloy Magazine |  | ,Alloy Magazine; Arrowhead Brake; Fluted Barrel,5
+Insidious (Adept),786352912,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Alloy Magazine | Dragonfly; Frenzy; Rolling Storm | Chaos Reshaped; Voltshot,Alloy Magazine; Arrowhead Brake; Chaos Reshaped; Dragonfly; Fluted Barrel; Frenzy; Rolling Storm; Voltshot,71
+Joxer's Longsword,157601190,ADDED,exact socket and frame compatibility,Fluted Barrel | Alloy Magazine; High-Caliber Rounds | Dragonfly; Repulsor Brace; Shoot to Loot | Destabilizing Rounds; Withering Gaze,Alloy Magazine; Destabilizing Rounds; Dragonfly; Fluted Barrel; High-Caliber Rounds; Repulsor Brace; Shoot to Loot; Withering Gaze,71
+Jurassic Green,2261046232,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Alloy Magazine |  | ,Alloy Magazine; Arrowhead Brake; Fluted Barrel,5
+Jurassic Green,2603335652,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Alloy Magazine |  | Incandescent,Alloy Magazine; Arrowhead Brake; Fluted Barrel; Incandescent,11
+Just in Case,715338174,ADDED,exact socket and frame compatibility,Jagged Edge | Swordmaster's Guard | Relentless Strikes | Whirlwind Blade,Jagged Edge; Relentless Strikes; Swordmaster's Guard; Whirlwind Blade,15
+Keen Thistle,1893967086,ADDED,exact socket and frame compatibility,Fluted Barrel | Tactical Mag | Envious Arsenal; Triple Tap | Bait and Switch; Fourth Time's the Charm,Bait and Switch; Envious Arsenal; Fluted Barrel; Fourth Time's the Charm; Tactical Mag; Triple Tap,35
+Keen Thistle (Adept),3503560035,ADDED,exact socket and frame compatibility,Fluted Barrel | Tactical Mag | Envious Arsenal; Triple Tap | Bait and Switch; Fourth Time's the Charm,Bait and Switch; Envious Arsenal; Fluted Barrel; Fourth Time's the Charm; Tactical Mag; Triple Tap,35
+Keraunios,2029899814,ADDED,exact socket and frame compatibility,Fluted Barrel | Light Battery |  | Detonator Beam; Jolting Feedback,Detonator Beam; Fluted Barrel; Jolting Feedback; Light Battery,11
+Kindled Orchid,2575506895,ADDED,exact socket and frame compatibility,Fluted Barrel | Alloy Magazine | Kill Clip | Explosive Payload,Alloy Magazine; Explosive Payload; Fluted Barrel; Kill Clip,15
+Koraxis's Distress (Adept),495442100,ADDED,exact socket and frame compatibility,Quick Launch | Mini Frags; Spike Grenades | Chain Reaction; Envious Arsenal; Reconstruction | Bait and Switch; Chaos Reshaped; Surrounded,Bait and Switch; Chain Reaction; Chaos Reshaped; Envious Arsenal; Mini Frags; Quick Launch; Reconstruction; Spike Grenades; Surrounded,95
+Last Foray,1106635211,ADDED,exact socket and frame compatibility,Fluted Barrel | Tactical Mag | Discord | Cascade Point; Incandescent,Cascade Point; Discord; Fluted Barrel; Incandescent; Tactical Mag,23
+Last Man Standing,4287947559,ADDED,exact socket and frame compatibility,Barrel Shroud | Assault Mag |  | Discord; One-Two Punch,Assault Mag; Barrel Shroud; Discord; One-Two Punch,11
+Last Man Standing,755130877,ADDED,exact socket and frame compatibility,Barrel Shroud | Assault Mag | Grave Robber | One-Two Punch,Assault Mag; Barrel Shroud; Grave Robber; One-Two Punch,15
+Last Perdition,188882152,ADDED,exact socket and frame compatibility, | Alloy Magazine | Outlaw | Rampage,Alloy Magazine; Outlaw; Rampage,7
+Lethal Abundance,2189073092,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Alloy Magazine; Flared Magwell | Slice | Hatchling,Alloy Magazine; Arrowhead Brake; Flared Magwell; Fluted Barrel; Hatchling; Slice,35
+Lethal Abundance,3428407746,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Alloy Magazine; Flared Magwell | Slice | Hatchling,Alloy Magazine; Arrowhead Brake; Flared Magwell; Fluted Barrel; Hatchling; Slice,35
+Line in the Sand,946443267,ADDED,exact socket and frame compatibility,Fluted Barrel | Enhanced Battery |  | Firing Line,Enhanced Battery; Firing Line; Fluted Barrel,7
+Lingering Dread,2026087437,ADDED,exact socket and frame compatibility,Quick Launch | Disorienting Grenades | Auto-Loading Holster | Chill Clip,Auto-Loading Holster; Chill Clip; Disorienting Grenades; Quick Launch,15
+Loaded Question,580961571,ADDED,exact socket and frame compatibility, |  | Auto-Loading Holster | Reservoir Burst,Auto-Loading Holster; Reservoir Burst,3
+Loaded Question (Adept),2914913838,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Accelerated Coils | Auto-Loading Holster; Envious Assassin; Overflow | Controlled Burst; Reservoir Burst,Accelerated Coils; Arrowhead Brake; Auto-Loading Holster; Controlled Burst; Envious Assassin; Fluted Barrel; Overflow; Reservoir Burst,71
+Lotus-Eater (Adept),2697143634,ADDED,exact socket and frame compatibility,Quick Launch; Volatile Launch | Alloy Magazine | Repulsor Brace | Destabilizing Rounds; Withering Gaze,Alloy Magazine; Destabilizing Rounds; Quick Launch; Repulsor Brace; Volatile Launch; Withering Gaze,35
+Lubrae's Ruin (Adept),1466006054,ADDED,exact socket and frame compatibility,Auxiliary Reserves | Alloy Magazine; Swap Mag | Close to Melee; Frenzy; Immovable Object | Chaos Reshaped; Surrounded; Unrelenting,Alloy Magazine; Auxiliary Reserves; Chaos Reshaped; Close to Melee; Frenzy; Immovable Object; Surrounded; Swap Mag; Unrelenting,95
+Luna's Howl,2763843899,ADDED,exact socket and frame compatibility,Fluted Barrel | Alloy Magazine; High-Caliber Rounds | Heal Clip | Incandescent,Alloy Magazine; Fluted Barrel; Heal Clip; High-Caliber Rounds; Incandescent,23
+Luna's Howl,3757612024,ADDED,exact socket and frame compatibility,Fluted Barrel | Alloy Magazine; High-Caliber Rounds | Heal Clip | Incandescent,Alloy Magazine; Fluted Barrel; Heal Clip; High-Caliber Rounds; Incandescent,23
+MIDA Mini-Tool,3089417788,ADDED,exact socket and frame compatibility,Fluted Barrel | Alloy Magazine |  | ,Alloy Magazine; Fluted Barrel,3
+Main Ingredient,253196586,ADDED,exact socket and frame compatibility, | Accelerated Coils |  | ,Accelerated Coils,1
+Malediction,3337727085,ADDED,exact socket and frame compatibility,Fluted Barrel |  | Enlightened Action | Explosive Payload,Enlightened Action; Explosive Payload; Fluted Barrel,7
+Martyr's Retribution,3850168899,ADDED,exact socket and frame compatibility,Quick Launch | High-Velocity Rounds | Auto-Loading Holster; Field Prep | ,Auto-Loading Holster; Field Prep; High-Velocity Rounds; Quick Launch,11
+Matador 64,2563012876,ADDED,exact socket and frame compatibility,Barrel Shroud | Assault Mag | Lead from Gold | One-Two Punch,Assault Mag; Barrel Shroud; Lead from Gold; One-Two Punch,15
+Mechabre,1280894514,ADDED,exact socket and frame compatibility,Fluted Barrel | Tactical Mag | Triple Tap | Vorpal Weapon,Fluted Barrel; Tactical Mag; Triple Tap; Vorpal Weapon,15
+Mechabre,3871226707,ADDED,exact socket and frame compatibility,Fluted Barrel | Tactical Mag | Triple Tap | Vorpal Weapon,Fluted Barrel; Tactical Mag; Triple Tap; Vorpal Weapon,15
+Mercurial Overreach,2073794990,ADDED,exact socket and frame compatibility,Fluted Barrel | Appended Mag | Discord | Vorpal Weapon,Appended Mag; Discord; Fluted Barrel; Vorpal Weapon,15
+Midha's Reckoning (Harrowed),3904516037,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Accelerated Coils | Cornered; Field Prep | Gear Shift; Surrounded,Accelerated Coils; Arrowhead Brake; Cornered; Field Prep; Fluted Barrel; Gear Shift; Surrounded,53
+Midnight Coup,2499720827,ADDED,exact socket and frame compatibility,Fluted Barrel | Alloy Magazine | Explosive Payload; Firefly; Shoot to Loot | Kinetic Tremors; One for All,Alloy Magazine; Explosive Payload; Firefly; Fluted Barrel; Kinetic Tremors; One for All; Shoot to Loot,47
+Midnight Coup,2763843898,ADDED,exact socket and frame compatibility,Fluted Barrel | Alloy Magazine | Explosive Payload; Firefly; Shoot to Loot | Kinetic Tremors; One for All,Alloy Magazine; Explosive Payload; Firefly; Fluted Barrel; Kinetic Tremors; One for All; Shoot to Loot,47
+Mindbender's Ambition,1094005544,ADDED,exact socket and frame compatibility,Barrel Shroud | Assault Mag | Threat Detector | One-Two Punch,Assault Mag; Barrel Shroud; One-Two Punch; Threat Detector,15
+Mindbender's Ambition,4117693024,ADDED,exact socket and frame compatibility,Barrel Shroud | Assault Mag | Threat Detector | ,Assault Mag; Barrel Shroud; Threat Detector,7
+Mindbender's Ambition (Adept),2074041946,ADDED,exact socket and frame compatibility,Barrel Shroud | Assault Mag | Threat Detector | One-Two Punch; Vorpal Weapon,Assault Mag; Barrel Shroud; One-Two Punch; Threat Detector; Vorpal Weapon,23
+Mindbender's Ambition (Adept),912150785,ADDED,exact socket and frame compatibility,Barrel Shroud | Assault Mag | Threat Detector | One-Two Punch,Assault Mag; Barrel Shroud; One-Two Punch; Threat Detector,15
+Mirror Imago (Adept),302039451,ADDED,exact socket and frame compatibility,Fluted Barrel | Alloy Magazine | Grave Robber; Pugilist | Hatchling,Alloy Magazine; Fluted Barrel; Grave Robber; Hatchling; Pugilist,23
+Mirror Imago (Adept),4116546788,ADDED,exact socket and frame compatibility,Fluted Barrel | Alloy Magazine | Grave Robber; Pugilist | Hatchling,Alloy Magazine; Fluted Barrel; Grave Robber; Hatchling; Pugilist,23
+Multimach CCX,3211624072,ADDED,exact socket and frame compatibility,Fluted Barrel | Alloy Magazine | Attrition Orbs | Kinetic Tremors,Alloy Magazine; Attrition Orbs; Fluted Barrel; Kinetic Tremors,15
+Multimach CCX,3717177717,ADDED,exact socket and frame compatibility, | Alloy Magazine |  | ,Alloy Magazine,1
+Mykel's Reverence (Adept),1986287028,ADDED,exact socket and frame compatibility,Fluted Barrel | Alloy Magazine; High-Caliber Rounds | Collective Demolition; Slice | Hatchling; Master of Arms,Alloy Magazine; Collective Demolition; Fluted Barrel; Hatchling; High-Caliber Rounds; Master of Arms; Slice,53
+Naeem's Lance,2806569825,ADDED,exact socket and frame compatibility,Fluted Barrel | Tactical Mag |  | ,Fluted Barrel; Tactical Mag,3
+Nameless Midnight,3040742682,ADDED,exact socket and frame compatibility, | Alloy Magazine |  | Explosive Payload,Alloy Magazine; Explosive Payload,3
+Nameless Midnight,996109059,ADDED,exact socket and frame compatibility,Fluted Barrel | Alloy Magazine |  | Explosive Payload; Kinetic Tremors,Alloy Magazine; Explosive Payload; Fluted Barrel; Kinetic Tremors,11
+Nation of Beasts,654370424,ADDED,exact socket and frame compatibility,Fluted Barrel | Alloy Magazine |  | Explosive Payload,Alloy Magazine; Explosive Payload; Fluted Barrel,7
+Nessa's Oblation (Adept),522366885,ADDED,exact socket and frame compatibility,Fluted Barrel | Assault Mag | Fourth Time's the Charm | Focused Fury; Vorpal Weapon,Assault Mag; Fluted Barrel; Focused Fury; Fourth Time's the Charm; Vorpal Weapon,23
+New Purpose,1780464822,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Alloy Magazine; High-Caliber Rounds |  | ,Alloy Magazine; Arrowhead Brake; Fluted Barrel; High-Caliber Rounds,8
+Nightshade,1974641289,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Alloy Magazine; High-Caliber Rounds |  | Hatchling,Alloy Magazine; Arrowhead Brake; Fluted Barrel; Hatchling; High-Caliber Rounds,17
+No Feelings,1931556011,ADDED,exact socket and frame compatibility, | Alloy Magazine |  | Explosive Payload,Alloy Magazine; Explosive Payload,3
+Non-Denouement (Adept),1039915310,ADDED,exact socket and frame compatibility,Elastic String | Compact Arrow Shaft | Dragonfly; Shoot to Loot; Successful Warm-Up | Chaos Reshaped; Meganeura; Voltshot,Chaos Reshaped; Compact Arrow Shaft; Dragonfly; Elastic String; Meganeura; Shoot to Loot; Successful Warm-Up; Voltshot,63
+Null Composure,1644680957,ADDED,exact socket and frame compatibility,Fluted Barrel |  |  | ,Fluted Barrel,1
+Nullify (Adept),892183998,ADDED,exact socket and frame compatibility,Fluted Barrel | Alloy Magazine | Burning Ambition; Firefly; Heal Clip | Chaos Reshaped; Incandescent; Meganeura,Alloy Magazine; Burning Ambition; Chaos Reshaped; Firefly; Fluted Barrel; Heal Clip; Incandescent; Meganeura,63
+Occluded Finality,852551895,ADDED,exact socket and frame compatibility,Fluted Barrel | Appended Mag |  | ,Appended Mag; Fluted Barrel,3
+Omniscient Eye,3454326177,ADDED,exact socket and frame compatibility,Fluted Barrel | Tactical Mag |  | ,Fluted Barrel; Tactical Mag,3
+Optative,2138599001,ADDED,exact socket and frame compatibility,Fluted Barrel | Alloy Magazine |  | ,Alloy Magazine; Fluted Barrel,3
+Out of Bounds,2988121501,ADDED,exact socket and frame compatibility,Fluted Barrel | Alloy Magazine; High-Caliber Rounds | Demolitionist | ,Alloy Magazine; Demolitionist; Fluted Barrel; High-Caliber Rounds,11
+Outlast,299665907,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Alloy Magazine; High-Caliber Rounds | Outlaw | ,Alloy Magazine; Arrowhead Brake; Fluted Barrel; High-Caliber Rounds; Outlaw,17
+Outrageous Fortune,4146702548,ADDED,exact socket and frame compatibility,Quick Launch | Spike Grenades |  | ,Quick Launch; Spike Grenades,3
+Oversoul Edict (Adept),578105049,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Alloy Magazine; High-Caliber Rounds | Rolling Storm | Gear Shift; Jolting Feedback; Voltshot,Alloy Magazine; Arrowhead Brake; Fluted Barrel; Gear Shift; High-Caliber Rounds; Jolting Feedback; Rolling Storm; Voltshot,71
+Oxygen SR3,3907337522,ADDED,exact socket and frame compatibility, |  |  | Meganeura,Meganeura,1
+PLUG ONE.1,1289000550,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Accelerated Coils |  | ,Accelerated Coils; Arrowhead Brake; Fluted Barrel,5
+PLUG ONE.1 (Adept),3106557243,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Accelerated Coils | Reconstruction | Controlled Burst; Voltshot,Accelerated Coils; Arrowhead Brake; Controlled Burst; Fluted Barrel; Reconstruction; Voltshot,35
+PLUG ONE.1 (Adept),534775659,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Accelerated Coils |  | ,Accelerated Coils; Arrowhead Brake; Fluted Barrel,5
+Parabellum,3926811686,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Alloy Magazine | Heal Clip | Attrition Orbs,Alloy Magazine; Arrowhead Brake; Attrition Orbs; Fluted Barrel; Heal Clip,23
+Patron of Lost Causes,2723241847,ADDED,exact socket and frame compatibility,Fluted Barrel | Alloy Magazine | Rapid Hit | ,Alloy Magazine; Fluted Barrel; Rapid Hit,7
+Peacebond,829330711,ADDED,exact socket and frame compatibility,Fluted Barrel | Alloy Magazine |  | ,Alloy Magazine; Fluted Barrel,3
+Perfect Paradox,1298672084,ADDED,exact socket and frame compatibility,Barrel Shroud | Tactical Mag | Pugilist; Threat Detector | One-Two Punch; Trench Barrel,Barrel Shroud; One-Two Punch; Pugilist; Tactical Mag; Threat Detector; Trench Barrel,35
+Perfect Paradox,3393519051,ADDED,exact socket and frame compatibility,Barrel Shroud | Tactical Mag | Threat Detector | One-Two Punch; Trench Barrel,Barrel Shroud; One-Two Punch; Tactical Mag; Threat Detector; Trench Barrel,23
+Perfect Pitch,3276304504,ADDED,exact socket and frame compatibility, |  |  | Incandescent,Incandescent,1
+Persuader,4083045006,ADDED,exact socket and frame compatibility, | Tactical Mag |  | ,Tactical Mag,1
+Pluperfect,1952163498,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | High-Caliber Rounds |  | Rampage,Arrowhead Brake; Fluted Barrel; High-Caliber Rounds; Rampage,11
+Point of the Stag,3434944005,ADDED,exact socket and frame compatibility,Elastic String |  |  | ,Elastic String,1
+Point of the Stag,3465233192,ADDED,exact socket and frame compatibility,Elastic String | Compact Arrow Shaft |  | ,Compact Arrow Shaft; Elastic String,3
+Point of the Stag,888872889,ADDED,exact socket and frame compatibility,Elastic String | Compact Arrow Shaft |  | ,Compact Arrow Shaft; Elastic String,3
+Positive Outlook,491078457,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Alloy Magazine; High-Caliber Rounds |  | Destabilizing Rounds,Alloy Magazine; Arrowhead Brake; Destabilizing Rounds; Fluted Barrel; High-Caliber Rounds,17
+Praedyth's Revenge,3653573172,ADDED,exact socket and frame compatibility,Fluted Barrel | Tactical Mag |  | ,Fluted Barrel; Tactical Mag,3
+Praedyth's Revenge (Timelost),1987769101,ADDED,exact socket and frame compatibility,Fluted Barrel | Tactical Mag |  | ,Fluted Barrel; Tactical Mag,3
+Pre Astyanax IV,192784503,ADDED,exact socket and frame compatibility,Elastic String | Compact Arrow Shaft |  | ,Compact Arrow Shaft; Elastic String,3
+Pre Astyanax IV,2932922810,ADDED,exact socket and frame compatibility,Elastic String | Compact Arrow Shaft |  | ,Compact Arrow Shaft; Elastic String,3
+Pre Astyanax IV (Adept),2063217087,ADDED,exact socket and frame compatibility,Elastic String | Compact Arrow Shaft |  | ,Compact Arrow Shaft; Elastic String,3
+Pre Astyanax IV (Adept),496556698,ADDED,exact socket and frame compatibility,Elastic String | Compact Arrow Shaft |  | ,Compact Arrow Shaft; Elastic String,3
+Premonition,208088207,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Alloy Magazine; High-Caliber Rounds |  | ,Alloy Magazine; Arrowhead Brake; Fluted Barrel; High-Caliber Rounds,8
+Prolonged Engagement,2349907931,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Alloy Magazine; High-Caliber Rounds |  | Headstone,Alloy Magazine; Arrowhead Brake; Fluted Barrel; Headstone; High-Caliber Rounds,17
+Prophet of Doom,4020742303,ADDED,exact socket and frame compatibility,Barrel Shroud | Assault Mag |  | One-Two Punch,Assault Mag; Barrel Shroud; One-Two Punch,7
+Psychopomp,3840794631,ADDED,exact socket and frame compatibility,Quick Launch | High-Velocity Rounds |  | ,High-Velocity Rounds; Quick Launch,3
+Psychopomp,4028298892,ADDED,exact socket and frame compatibility,Quick Launch | High-Velocity Rounds |  | ,High-Velocity Rounds; Quick Launch,3
+Psychopomp (Adept),2553380021,ADDED,exact socket and frame compatibility,Quick Launch | High-Velocity Rounds |  | ,High-Velocity Rounds; Quick Launch,3
+Psychopomp (Adept),704410186,ADDED,exact socket and frame compatibility,Quick Launch | High-Velocity Rounds |  | ,High-Velocity Rounds; Quick Launch,3
+Punching Out,378498222,ADDED,exact socket and frame compatibility,Fluted Barrel | Alloy Magazine; High-Caliber Rounds |  | ,Alloy Magazine; Fluted Barrel; High-Caliber Rounds,5
+Pyroclastic Flow,1289324202,ADDED,exact socket and frame compatibility,Quick Launch | Impact Casing |  | ,Impact Casing; Quick Launch,3
+Python,838556752,ADDED,exact socket and frame compatibility, |  | Overflow | One-Two Punch,One-Two Punch; Overflow,3
+Qullim's Terminus (Harrowed),3248429089,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Alloy Magazine; Extended Mag | Demolitionist; Unrelenting | Crystalline Corpsebloom; Headstone; Mega Kill Clip,Alloy Magazine; Arrowhead Brake; Crystalline Corpsebloom; Demolitionist; Extended Mag; Fluted Barrel; Headstone; Mega Kill Clip; Unrelenting,107
+Rake Angle (Adept),3997086838,ADDED,exact socket and frame compatibility,Auxiliary Reserves | Alloy Magazine; Swap Mag | Lead from Gold; Overflow; Rimestealer | Chill Clip; Close to Melee,Alloy Magazine; Auxiliary Reserves; Chill Clip; Close to Melee; Lead from Gold; Overflow; Rimestealer; Swap Mag,71
+Randy's Throwing Knife,3535742959,ADDED,exact socket and frame compatibility,Fluted Barrel |  | Rapid Hit | ,Fluted Barrel; Rapid Hit,3
+Reckless Endangerment,3216652511,ADDED,exact socket and frame compatibility, | Assault Mag |  | ,Assault Mag,1
+Redrix's Estoc,3218364298,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Alloy Magazine |  | Headstone,Alloy Magazine; Arrowhead Brake; Fluted Barrel; Headstone,11
+Reed's Regret (Adept),2475355656,ADDED,exact socket and frame compatibility,Fluted Barrel | Enhanced Battery | Triple Tap | Firing Line; Focused Fury,Enhanced Battery; Firing Line; Fluted Barrel; Focused Fury; Triple Tap,23
+Refusal of the Call,2671849376,ADDED,exact socket and frame compatibility,Auxiliary Reserves | Alloy Magazine; Swap Mag | Slice | ,Alloy Magazine; Auxiliary Reserves; Slice; Swap Mag,11
+Refusal of the Call,3269398063,ADDED,exact socket and frame compatibility,Auxiliary Reserves | Alloy Magazine; Swap Mag | Slice | ,Alloy Magazine; Auxiliary Reserves; Slice; Swap Mag,11
+Refusal of the Call (Adept),25228802,ADDED,exact socket and frame compatibility,Auxiliary Reserves | Alloy Magazine; Swap Mag | Slice | ,Alloy Magazine; Auxiliary Reserves; Slice; Swap Mag,11
+Refusal of the Call (Adept),2755584425,ADDED,exact socket and frame compatibility,Auxiliary Reserves | Alloy Magazine; Swap Mag | Slice | ,Alloy Magazine; Auxiliary Reserves; Slice; Swap Mag,11
+Retold Tale,346136302,ADDED,exact socket and frame compatibility,Barrel Shroud | Assault Mag | Quickdraw | One-Two Punch,Assault Mag; Barrel Shroud; One-Two Punch; Quickdraw,15
+Retold Tale,871900124,ADDED,exact socket and frame compatibility,Barrel Shroud | Assault Mag | Quickdraw | One-Two Punch,Assault Mag; Barrel Shroud; One-Two Punch; Quickdraw,15
+Retrofuturist,1402766122,ADDED,exact socket and frame compatibility,Barrel Shroud | Assault Mag |  | Trench Barrel,Assault Mag; Barrel Shroud; Trench Barrel,7
+Riiswalker,108221785,ADDED,exact socket and frame compatibility,Barrel Shroud | Assault Mag |  | Vorpal Weapon,Assault Mag; Barrel Shroud; Vorpal Weapon,7
+Riptide,2715240478,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Accelerated Coils | Auto-Loading Holster | Chill Clip,Accelerated Coils; Arrowhead Brake; Auto-Loading Holster; Chill Clip; Fluted Barrel,23
+Roar of the Bear,2231910050,ADDED,exact socket and frame compatibility,Quick Launch | Impact Casing |  | ,Impact Casing; Quick Launch,3
+Roar of the Bear,308332265,ADDED,exact socket and frame compatibility,Quick Launch | Impact Casing |  | ,Impact Casing; Quick Launch,3
+Roar of the Bear,4009352833,ADDED,exact socket and frame compatibility,Quick Launch | Impact Casing |  | ,Impact Casing; Quick Launch,3
+Rose,882778888,ADDED,exact socket and frame compatibility,Fluted Barrel | Alloy Magazine |  | Explosive Payload,Alloy Magazine; Explosive Payload; Fluted Barrel,7
+Rufus's Fury (Adept),342514437,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Alloy Magazine; High-Caliber Rounds | Slice | Chaos Reshaped; Hatchling,Alloy Magazine; Arrowhead Brake; Chaos Reshaped; Fluted Barrel; Hatchling; High-Caliber Rounds; Slice,53
+Sacred Provenance,2408405461,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Alloy Magazine; High-Caliber Rounds |  | ,Alloy Magazine; Arrowhead Brake; Fluted Barrel; High-Caliber Rounds,8
+Salvager's Salvo,2060863616,ADDED,exact socket and frame compatibility,Quick Launch | Spike Grenades |  | ,Quick Launch; Spike Grenades,3
+Scathelocke,602618796,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Alloy Magazine |  | ,Alloy Magazine; Arrowhead Brake; Fluted Barrel,5
+Scintillation (Adept),1492522228,ADDED,exact socket and frame compatibility,Arrowhead Brake | Enhanced Battery | Rewind Rounds; Slice | Bait and Switch; Surrounded,Arrowhead Brake; Bait and Switch; Enhanced Battery; Rewind Rounds; Slice; Surrounded,35
+Service Revolver,834081972,ADDED,exact socket and frame compatibility, | Alloy Magazine |  | ,Alloy Magazine,1
+Seventh Seraph CQC-12,1821724780,ADDED,exact socket and frame compatibility,Barrel Shroud | Assault Mag |  | Trench Barrel,Assault Mag; Barrel Shroud; Trench Barrel,7
+Seventh Seraph Carbine,1561006927,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel |  |  | ,Arrowhead Brake; Fluted Barrel,2
+Seventh Seraph Carbine,4070357005,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Seraph Rounds |  | ,Arrowhead Brake; Fluted Barrel; Seraph Rounds,5
+Seventh Seraph Officer Revolver,1555959830,ADDED,exact socket and frame compatibility,Fluted Barrel | Seraph Rounds |  | ,Fluted Barrel; Seraph Rounds,3
+Seventh Seraph Officer Revolver,3037520408,ADDED,exact socket and frame compatibility,Fluted Barrel |  |  | ,Fluted Barrel,1
+Seventh Seraph SAW,2582755344,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel |  |  | ,Arrowhead Brake; Fluted Barrel,2
+Seventh Seraph SI-2,3937866388,ADDED,exact socket and frame compatibility,Fluted Barrel |  |  | Surrounded,Fluted Barrel; Surrounded,3
+Seventh Seraph VY-7,766323545,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel |  | Ambitious Assassin | ,Ambitious Assassin; Arrowhead Brake; Fluted Barrel,5
+Shadow Price,2633186522,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Alloy Magazine; Flared Magwell |  | ,Alloy Magazine; Arrowhead Brake; Flared Magwell; Fluted Barrel,8
+Shadow Price (Adept),1056103557,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Alloy Magazine; Flared Magwell | Attrition Orbs | Voltshot,Alloy Magazine; Arrowhead Brake; Attrition Orbs; Flared Magwell; Fluted Barrel; Voltshot,35
+Shadow Price (Adept),2147010335,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Alloy Magazine; Flared Magwell |  | ,Alloy Magazine; Arrowhead Brake; Flared Magwell; Fluted Barrel,8
+Shayura's Wrath,2022294213,ADDED,exact socket and frame compatibility,Fluted Barrel | Alloy Magazine; High-Caliber Rounds | Repulsor Brace | Destabilizing Rounds,Alloy Magazine; Destabilizing Rounds; Fluted Barrel; High-Caliber Rounds; Repulsor Brace,23
+Shayura's Wrath,3682803680,ADDED,exact socket and frame compatibility,Fluted Barrel | Alloy Magazine; High-Caliber Rounds |  | ,Alloy Magazine; Fluted Barrel; High-Caliber Rounds,5
+Shayura's Wrath (Adept),4023807721,ADDED,exact socket and frame compatibility,Fluted Barrel | Alloy Magazine; High-Caliber Rounds |  | ,Alloy Magazine; Fluted Barrel; High-Caliber Rounds,5
+Shayura's Wrath (Adept),501345268,ADDED,exact socket and frame compatibility,Fluted Barrel | Alloy Magazine; High-Caliber Rounds | Repulsor Brace | Destabilizing Rounds,Alloy Magazine; Destabilizing Rounds; Fluted Barrel; High-Caliber Rounds; Repulsor Brace,23
+Silicon Neuroma (Adept),1387987271,ADDED,exact socket and frame compatibility,Fluted Barrel | Tactical Mag | Triple Tap | Firing Line; Focused Fury,Firing Line; Fluted Barrel; Focused Fury; Tactical Mag; Triple Tap,23
+Sleepless,2140635451,ADDED,exact socket and frame compatibility,Quick Launch | Impact Casing | Auto-Loading Holster | Bipod,Auto-Loading Holster; Bipod; Impact Casing; Quick Launch,15
+Sleepless,3740842661,ADDED,exact socket and frame compatibility,Quick Launch | Impact Casing | Auto-Loading Holster | ,Auto-Loading Holster; Impact Casing; Quick Launch,7
+Smite of Merain (Harrowed),3407395594,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Alloy Magazine | Ancillary Ordinance; Bewildering Burst | Firefly,Alloy Magazine; Ancillary Ordinance; Arrowhead Brake; Bewildering Burst; Firefly; Fluted Barrel,35
+Sojourner's Tale,599895591,ADDED,exact socket and frame compatibility,Fluted Barrel | Assault Mag | Auto-Loading Holster | ,Assault Mag; Auto-Loading Holster; Fluted Barrel,7
+Sola's Scar,1313528549,ADDED,exact socket and frame compatibility,Enduring Blade; Jagged Edge | Heavy Guard; Swordmaster's Guard | Relentless Strikes | Chain Reaction,Chain Reaction; Enduring Blade; Heavy Guard; Jagged Edge; Relentless Strikes; Swordmaster's Guard,35
+Sola's Scar (Adept),3847137620,ADDED,exact socket and frame compatibility,Enduring Blade; Jagged Edge | Heavy Guard; Swordmaster's Guard | Relentless Strikes | Chain Reaction,Chain Reaction; Enduring Blade; Heavy Guard; Jagged Edge; Relentless Strikes; Swordmaster's Guard,35
+Sole Survivor,1115104187,ADDED,exact socket and frame compatibility,Fluted Barrel | Appended Mag |  | ,Appended Mag; Fluted Barrel,3
+Sole Survivor,1150492185,ADDED,exact socket and frame compatibility,Fluted Barrel | Appended Mag |  | ,Appended Mag; Fluted Barrel,3
+Something New,1856262127,ADDED,exact socket and frame compatibility,Fluted Barrel | Alloy Magazine; High-Caliber Rounds |  | Headstone,Alloy Magazine; Fluted Barrel; Headstone; High-Caliber Rounds,11
+Something New,3240434620,ADDED,exact socket and frame compatibility,Fluted Barrel | Alloy Magazine; High-Caliber Rounds |  | Headstone,Alloy Magazine; Fluted Barrel; Headstone; High-Caliber Rounds,11
+Something New,586671776,ADDED,exact socket and frame compatibility,Fluted Barrel | Alloy Magazine; High-Caliber Rounds | Demolitionist | Headstone,Alloy Magazine; Demolitionist; Fluted Barrel; Headstone; High-Caliber Rounds,23
+Song of Ir Yût (Adept),407511664,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Alloy Magazine; Extended Mag | Demolitionist; Jolting Feedback; Unrelenting | Cascade Point; Master of Arms; Mega Kill Clip,Alloy Magazine; Arrowhead Brake; Cascade Point; Demolitionist; Extended Mag; Fluted Barrel; Jolting Feedback; Master of Arms; Mega Kill Clip; Unrelenting,143
+Sorrow's Verse,2496875173,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Alloy Magazine; Flared Magwell |  | ,Alloy Magazine; Arrowhead Brake; Flared Magwell; Fluted Barrel,8
+Spoiler Alert,2588048270,ADDED,exact socket and frame compatibility, | Alloy Magazine; High-Caliber Rounds | Feeding Frenzy; Threat Detector | Frenzy; Swashbuckler,Alloy Magazine; Feeding Frenzy; Frenzy; High-Caliber Rounds; Swashbuckler; Threat Detector,26
+Stars in Shadow,2050789284,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Alloy Magazine |  | ,Alloy Magazine; Arrowhead Brake; Fluted Barrel,5
+Stay Frosty,1891321753,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Alloy Magazine |  | Headstone,Alloy Magazine; Arrowhead Brake; Fluted Barrel; Headstone,11
+Stay Frosty,2812100428,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Alloy Magazine |  | Headstone,Alloy Magazine; Arrowhead Brake; Fluted Barrel; Headstone,11
+Steelfeather Repeater,1251729046,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Alloy Magazine; High-Caliber Rounds |  | ,Alloy Magazine; Arrowhead Brake; Fluted Barrel; High-Caliber Rounds,8
+Stormchaser,3652506829,ADDED,exact socket and frame compatibility,Arrowhead Brake | Enhanced Battery | Clown Cartridge | ,Arrowhead Brake; Clown Cartridge; Enhanced Battery,7
+Subjunctive,2663204025,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Alloy Magazine | Threat Detector | ,Alloy Magazine; Arrowhead Brake; Fluted Barrel; Threat Detector,11
+Submission (Adept),1941816543,ADDED,exact socket and frame compatibility,Fluted Barrel | Alloy Magazine | Kinetic Tremors | Chaos Reshaped,Alloy Magazine; Chaos Reshaped; Fluted Barrel; Kinetic Tremors,15
+Subzero Salvo,42351395,ADDED,exact socket and frame compatibility,Quick Launch | Impact Casing |  | ,Impact Casing; Quick Launch,3
+Summum Bonum (Adept),2001697739,ADDED,exact socket and frame compatibility,Jagged Edge | Swordmaster's Guard | Attrition Orbs; Deconstruct; Relentless Strikes | Chaos Reshaped; Elemental Honing; Surrounded,Attrition Orbs; Chaos Reshaped; Deconstruct; Elemental Honing; Jagged Edge; Relentless Strikes; Surrounded; Swordmaster's Guard,63
+Survivor's Epitaph,310708513,ADDED,exact socket and frame compatibility,Fluted Barrel | Alloy Magazine | Rapid Hit | ,Alloy Magazine; Fluted Barrel; Rapid Hit,7
+Swarm of the Raven,1972985595,ADDED,exact socket and frame compatibility,Quick Launch | Spike Grenades | Auto-Loading Holster | ,Auto-Loading Holster; Quick Launch; Spike Grenades,7
+Swordbreaker (Adept),1239700299,ADDED,exact socket and frame compatibility,Barrel Shroud | Assault Mag | Demolitionist; Slice | Chaos Reshaped; One-Two Punch; Surrounded,Assault Mag; Barrel Shroud; Chaos Reshaped; Demolitionist; One-Two Punch; Slice; Surrounded,47
+Synchronic Roulette,811403305,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Alloy Magazine; High-Caliber Rounds |  | Hatchling,Alloy Magazine; Arrowhead Brake; Fluted Barrel; Hatchling; High-Caliber Rounds,17
+THE SWARM,47772649,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Alloy Magazine |  | Dragonfly,Alloy Magazine; Arrowhead Brake; Dragonfly; Fluted Barrel,11
+THE SWARM (Adept),3836861464,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Alloy Magazine |  | Dragonfly,Alloy Magazine; Arrowhead Brake; Dragonfly; Fluted Barrel,11
+THE SWARM (Adept),566740455,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Alloy Magazine | Feeding Frenzy | Dragonfly; Golden Tricorn,Alloy Magazine; Arrowhead Brake; Dragonfly; Feeding Frenzy; Fluted Barrel; Golden Tricorn,35
+Taraxippos,1389546626,ADDED,exact socket and frame compatibility,Fluted Barrel | Alloy Magazine |  | Explosive Payload; Hatchling,Alloy Magazine; Explosive Payload; Fluted Barrel; Hatchling,11
+Taraxippos,3007479950,ADDED,exact socket and frame compatibility,Fluted Barrel | Alloy Magazine | Enlightened Action | Explosive Payload; Hatchling,Alloy Magazine; Enlightened Action; Explosive Payload; Fluted Barrel; Hatchling,23
+Tatara Gaze,1449922174,ADDED,exact socket and frame compatibility,Fluted Barrel | Tactical Mag |  | ,Fluted Barrel; Tactical Mag,3
+Techeun Force,4094657108,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Accelerated Coils | Kill Clip | ,Accelerated Coils; Arrowhead Brake; Fluted Barrel; Kill Clip,11
+Temptation's Hook,35794111,ADDED,exact socket and frame compatibility,Jagged Edge; Tempered Edge | Heavy Guard; Swordmaster's Guard | Relentless Strikes | En Garde; Whirlwind Blade,En Garde; Heavy Guard; Jagged Edge; Relentless Strikes; Swordmaster's Guard; Tempered Edge; Whirlwind Blade,53
+The Comedian (Adept),2443900757,ADDED,exact socket and frame compatibility,Barrel Shroud | Assault Mag | Lead from Gold | Trench Barrel; Vorpal Weapon,Assault Mag; Barrel Shroud; Lead from Gold; Trench Barrel; Vorpal Weapon,23
+The Epicurean,4124357815,ADDED,exact socket and frame compatibility,Fluted Barrel | Accelerated Coils |  | Backup Plan,Accelerated Coils; Backup Plan; Fluted Barrel,7
+The Guiding Sight,1161561386,ADDED,exact socket and frame compatibility,Fluted Barrel | Alloy Magazine |  | Hatchling,Alloy Magazine; Fluted Barrel; Hatchling,7
+The Hero's Burden,1865351684,ADDED,exact socket and frame compatibility, | Alloy Magazine |  | Kill Clip,Alloy Magazine; Kill Clip,3
+The Hero's Burden,2488587246,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Alloy Magazine | Feeding Frenzy | Kill Clip,Alloy Magazine; Arrowhead Brake; Feeding Frenzy; Fluted Barrel; Kill Clip,23
+The Hothead,4255171531,ADDED,exact socket and frame compatibility,Quick Launch | Impact Casing | Auto-Loading Holster | ,Auto-Loading Holster; Impact Casing; Quick Launch,7
+The Hothead (Adept),1866778462,ADDED,exact socket and frame compatibility,Quick Launch | Impact Casing | Auto-Loading Holster | ,Auto-Loading Holster; Impact Casing; Quick Launch,7
+The Immortal,4039572196,ADDED,exact socket and frame compatibility,Fluted Barrel | Alloy Magazine; High-Caliber Rounds |  | ,Alloy Magazine; Fluted Barrel; High-Caliber Rounds,5
+The Immortal (Adept),3193598749,ADDED,exact socket and frame compatibility,Fluted Barrel | Alloy Magazine; High-Caliber Rounds |  | ,Alloy Magazine; Fluted Barrel; High-Caliber Rounds,5
+The Inquisitor,2185327324,ADDED,exact socket and frame compatibility,Fluted Barrel | Assault Mag |  | ,Assault Mag; Fluted Barrel,3
+The Inquisitor,2653171212,ADDED,exact socket and frame compatibility,Fluted Barrel | Assault Mag |  | ,Assault Mag; Fluted Barrel,3
+The Inquisitor,51129316,ADDED,exact socket and frame compatibility,Fluted Barrel | Assault Mag |  | Cascade Point,Assault Mag; Cascade Point; Fluted Barrel,7
+The Inquisitor (Adept),2307365,ADDED,exact socket and frame compatibility,Fluted Barrel | Assault Mag |  | ,Assault Mag; Fluted Barrel,3
+The Inquisitor (Adept),2330860573,ADDED,exact socket and frame compatibility,Fluted Barrel | Assault Mag |  | Cascade Point,Assault Mag; Cascade Point; Fluted Barrel,7
+The Inquisitor (Adept),825554997,ADDED,exact socket and frame compatibility,Fluted Barrel | Assault Mag |  | ,Assault Mag; Fluted Barrel,3
+The Keening,409551876,ADDED,exact socket and frame compatibility,Fluted Barrel | Alloy Magazine; High-Caliber Rounds |  | Dragonfly,Alloy Magazine; Dragonfly; Fluted Barrel; High-Caliber Rounds,11
+The Last Dance,2009277538,ADDED,exact socket and frame compatibility, | Alloy Magazine; High-Caliber Rounds | Outlaw; Threat Detector | Dragonfly; Kill Clip,Alloy Magazine; Dragonfly; High-Caliber Rounds; Kill Clip; Outlaw; Threat Detector,26
+The Messenger,3658188704,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Alloy Magazine; High-Caliber Rounds |  | ,Alloy Magazine; Arrowhead Brake; Fluted Barrel; High-Caliber Rounds,8
+The Messenger,3796795102,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Alloy Magazine; High-Caliber Rounds |  | Kinetic Tremors,Alloy Magazine; Arrowhead Brake; Fluted Barrel; High-Caliber Rounds; Kinetic Tremors,17
+The Messenger (Adept),1173780905,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Alloy Magazine; High-Caliber Rounds |  | ,Alloy Magazine; Arrowhead Brake; Fluted Barrel; High-Caliber Rounds,8
+The Messenger (Adept),364665267,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Alloy Magazine; High-Caliber Rounds |  | Kinetic Tremors,Alloy Magazine; Arrowhead Brake; Fluted Barrel; High-Caliber Rounds; Kinetic Tremors,17
+The Militia's Birthright,3745974521,ADDED,exact socket and frame compatibility,Quick Launch | Disorienting Grenades |  | Auto-Loading Holster,Auto-Loading Holster; Disorienting Grenades; Quick Launch,7
+The Militia's Birthright (Adept),2378101424,ADDED,exact socket and frame compatibility,Quick Launch | Disorienting Grenades | Lead from Gold; Slideways | Auto-Loading Holster,Auto-Loading Holster; Disorienting Grenades; Lead from Gold; Quick Launch; Slideways,23
+The Militia's Birthright (Adept),4162642204,ADDED,exact socket and frame compatibility,Quick Launch | Disorienting Grenades | Lead from Gold; Slideways | Auto-Loading Holster,Auto-Loading Holster; Disorienting Grenades; Lead from Gold; Quick Launch; Slideways,23
+The Mountaintop,3993415705,ADDED,exact socket and frame compatibility, | Spike Grenades |  | ,Spike Grenades,1
+The Palindrome,2876244791,ADDED,exact socket and frame compatibility,Fluted Barrel | Alloy Magazine | Explosive Payload | ,Alloy Magazine; Explosive Payload; Fluted Barrel,7
+The Palindrome (Adept),4077588826,ADDED,exact socket and frame compatibility,Fluted Barrel | Alloy Magazine | Explosive Payload | ,Alloy Magazine; Explosive Payload; Fluted Barrel,7
+The Prophet (Adept),3019024381,ADDED,exact socket and frame compatibility,Fluted Barrel | Alloy Magazine | Demolitionist; Enlightened Action | Headstone,Alloy Magazine; Demolitionist; Enlightened Action; Fluted Barrel; Headstone,23
+The Recluse,1050806815,ADDED,exact socket and frame compatibility,Fluted Barrel | Alloy Magazine; High-Caliber Rounds | Repulsor Brace | Destabilizing Rounds,Alloy Magazine; Destabilizing Rounds; Fluted Barrel; High-Caliber Rounds; Repulsor Brace,23
+The Recluse,3098328572,ADDED,exact socket and frame compatibility,Fluted Barrel | Alloy Magazine; High-Caliber Rounds | Repulsor Brace | Destabilizing Rounds,Alloy Magazine; Destabilizing Rounds; Fluted Barrel; High-Caliber Rounds; Repulsor Brace,23
+The Ringing Nail,93253474,ADDED,exact socket and frame compatibility, | Alloy Magazine; High-Caliber Rounds |  | ,Alloy Magazine; High-Caliber Rounds,2
+The Riposte,3754408118,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Alloy Magazine; High-Caliber Rounds | Repulsor Brace | Desperate Measures; Destabilizing Rounds,Alloy Magazine; Arrowhead Brake; Desperate Measures; Destabilizing Rounds; Fluted Barrel; High-Caliber Rounds; Repulsor Brace,53
+The Slammer,2889501828,ADDED,exact socket and frame compatibility,Tempered Edge | Heavy Guard; Swordmaster's Guard | Eager Edge | Cold Steel,Cold Steel; Eager Edge; Heavy Guard; Swordmaster's Guard; Tempered Edge,23
+The Slammer (Adept),1354727549,ADDED,exact socket and frame compatibility,Tempered Edge | Heavy Guard; Swordmaster's Guard | Eager Edge | Cold Steel,Cold Steel; Eager Edge; Heavy Guard; Swordmaster's Guard; Tempered Edge,23
+The Summoner,1820994983,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Alloy Magazine; High-Caliber Rounds | Heal Clip | Incandescent,Alloy Magazine; Arrowhead Brake; Fluted Barrel; Heal Clip; High-Caliber Rounds; Incandescent,35
+The Summoner,1907698332,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Alloy Magazine; High-Caliber Rounds |  | ,Alloy Magazine; Arrowhead Brake; Fluted Barrel; High-Caliber Rounds,8
+The Summoner (Adept),1292594730,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Alloy Magazine; High-Caliber Rounds | Heal Clip | Incandescent,Alloy Magazine; Arrowhead Brake; Fluted Barrel; Heal Clip; High-Caliber Rounds; Incandescent,35
+The Summoner (Adept),3514144928,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Alloy Magazine; High-Caliber Rounds |  | ,Alloy Magazine; Arrowhead Brake; Fluted Barrel; High-Caliber Rounds,8
+The Supremacy,686951703,ADDED,exact socket and frame compatibility,Fluted Barrel | Appended Mag |  | ,Appended Mag; Fluted Barrel,3
+The Title,294129361,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Alloy Magazine; High-Caliber Rounds |  | Surrounded,Alloy Magazine; Arrowhead Brake; Fluted Barrel; High-Caliber Rounds; Surrounded,17
+The Title,3559361670,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Alloy Magazine; High-Caliber Rounds |  | Surrounded,Alloy Magazine; Arrowhead Brake; Fluted Barrel; High-Caliber Rounds; Surrounded,17
+The Wizened Rebuke,1999697514,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Accelerated Coils |  | ,Accelerated Coils; Arrowhead Brake; Fluted Barrel,5
+The Wizened Rebuke,2290416,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Accelerated Coils |  | ,Accelerated Coils; Arrowhead Brake; Fluted Barrel,5
+The Wizened Rebuke,930590127,ADDED,exact socket and frame compatibility, | Accelerated Coils |  | ,Accelerated Coils,1
+Thermal Erosion,1766088024,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Alloy Magazine; Extended Mag; High-Caliber Rounds |  | ,Alloy Magazine; Arrowhead Brake; Extended Mag; Fluted Barrel; High-Caliber Rounds,11
+Threat Level,1664372054,ADDED,exact socket and frame compatibility,Barrel Shroud | Tactical Mag |  | ,Barrel Shroud; Tactical Mag,3
+Tigerspite,2465372924,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Alloy Magazine; High-Caliber Rounds |  | Kinetic Tremors,Alloy Magazine; Arrowhead Brake; Fluted Barrel; High-Caliber Rounds; Kinetic Tremors,17
+Tigerspite,640114618,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Alloy Magazine; High-Caliber Rounds |  | ,Alloy Magazine; Arrowhead Brake; Fluted Barrel; High-Caliber Rounds,8
+Tomorrow's Answer,3009199534,ADDED,exact socket and frame compatibility,Quick Launch | Impact Casing | Air Trigger; Envious Arsenal; Envious Assassin | Bait and Switch; Bipod,Air Trigger; Bait and Switch; Bipod; Envious Arsenal; Envious Assassin; Impact Casing; Quick Launch,47
+Tomorrow's Answer,958384347,ADDED,exact socket and frame compatibility,Quick Launch | Impact Casing |  | ,Impact Casing; Quick Launch,3
+Tomorrow's Answer (Adept),1366917989,ADDED,exact socket and frame compatibility,Quick Launch | Impact Casing |  | ,Impact Casing; Quick Launch,3
+Tomorrow's Answer (Adept),303107619,ADDED,exact socket and frame compatibility,Quick Launch | Impact Casing | Air Trigger; Envious Arsenal; Envious Assassin | Bait and Switch; Bipod,Air Trigger; Bait and Switch; Bipod; Envious Arsenal; Envious Assassin; Impact Casing; Quick Launch,47
+Tranquility,1645386487,ADDED,exact socket and frame compatibility,Fluted Barrel | Appended Mag |  | ,Appended Mag; Fluted Barrel,3
+Transfiguration,3799980700,ADDED,exact socket and frame compatibility,Fluted Barrel | Alloy Magazine | Rampage | ,Alloy Magazine; Fluted Barrel; Rampage,7
+Trophy Hunter,4166221755,ADDED,exact socket and frame compatibility,Fluted Barrel | Tactical Mag | Lead from Gold; Triple Tap | ,Fluted Barrel; Lead from Gold; Tactical Mag; Triple Tap,11
+Trust,2850664015,ADDED,exact socket and frame compatibility,Fluted Barrel | Alloy Magazine |  | Explosive Payload; Incandescent,Alloy Magazine; Explosive Payload; Fluted Barrel; Incandescent,11
+Trust,4077196130,ADDED,exact socket and frame compatibility,Fluted Barrel | Alloy Magazine |  | Explosive Payload,Alloy Magazine; Explosive Payload; Fluted Barrel,7
+Truthteller,1946491241,ADDED,exact socket and frame compatibility,Quick Launch | Disorienting Grenades | Grave Robber | ,Disorienting Grenades; Grave Robber; Quick Launch,7
+Twilight Oath,1874424704,ADDED,exact socket and frame compatibility,Fluted Barrel | Tactical Mag | Envious Assassin | Precision Instrument,Envious Assassin; Fluted Barrel; Precision Instrument; Tactical Mag,15
+Twilight Oath,3297863558,ADDED,exact socket and frame compatibility,Fluted Barrel | Tactical Mag |  | ,Fluted Barrel; Tactical Mag,3
+Tyranny of Heaven,2721249463,ADDED,exact socket and frame compatibility,Elastic String | Compact Arrow Shaft |  | ,Compact Arrow Shaft; Elastic String,3
+Undercurrent (Adept),672957262,ADDED,exact socket and frame compatibility,Quick Launch | High-Velocity Rounds | Demolitionist; Field Prep; Lead from Gold | Attrition Orbs; Voltshot,Attrition Orbs; Demolitionist; Field Prep; High-Velocity Rounds; Lead from Gold; Quick Launch; Voltshot,47
+Undercurrent (Adept),817909300,ADDED,exact socket and frame compatibility,Quick Launch | High-Velocity Rounds | Demolitionist; Field Prep; Lead from Gold | Attrition Orbs; Voltshot,Attrition Orbs; Demolitionist; Field Prep; High-Velocity Rounds; Lead from Gold; Quick Launch; Voltshot,47
+Unending Tempest,2510526114,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Alloy Magazine |  | Headstone,Alloy Magazine; Arrowhead Brake; Fluted Barrel; Headstone,11
+Unexpected Resurgence (Adept),1141586039,ADDED,exact socket and frame compatibility,Auxiliary Reserves | Alloy Magazine; Swap Mag | Auto-Loading Holster; Impulse Amplifier | Close to Melee; Frenzy; Surrounded,Alloy Magazine; Auto-Loading Holster; Auxiliary Reserves; Close to Melee; Frenzy; Impulse Amplifier; Surrounded; Swap Mag,71
+Unforgiven,3000847393,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Alloy Magazine; High-Caliber Rounds |  | Repulsor Brace,Alloy Magazine; Arrowhead Brake; Fluted Barrel; High-Caliber Rounds; Repulsor Brace,17
+Unsworn,1303313141,ADDED,exact socket and frame compatibility,Fluted Barrel | Light Battery | Shoot to Loot; Tear | Detonator Beam; Hatchling,Detonator Beam; Fluted Barrel; Hatchling; Light Battery; Shoot to Loot; Tear,35
+Unwavering Duty,3624844116,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Alloy Magazine; Extended Mag; High-Caliber Rounds | Auto-Loading Holster | Killing Tally,Alloy Magazine; Arrowhead Brake; Auto-Loading Holster; Extended Mag; Fluted Barrel; High-Caliber Rounds; Killing Tally,47
+Unwavering Duty,906840740,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Alloy Magazine; Extended Mag; High-Caliber Rounds | Auto-Loading Holster | Killing Tally,Alloy Magazine; Arrowhead Brake; Auto-Loading Holster; Extended Mag; Fluted Barrel; High-Caliber Rounds; Killing Tally,47
+Unwavering Duty (Adept),2759251821,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Alloy Magazine; Extended Mag; High-Caliber Rounds | Auto-Loading Holster | Killing Tally,Alloy Magazine; Arrowhead Brake; Auto-Loading Holster; Extended Mag; Fluted Barrel; High-Caliber Rounds; Killing Tally,47
+Unwavering Duty (Adept),3444632029,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Alloy Magazine; Extended Mag; High-Caliber Rounds | Auto-Loading Holster | Killing Tally,Alloy Magazine; Arrowhead Brake; Auto-Loading Holster; Extended Mag; Fluted Barrel; High-Caliber Rounds; Killing Tally,47
+Unworthy,2226158470,ADDED,exact socket and frame compatibility,Fluted Barrel | Alloy Magazine; High-Caliber Rounds | Firefly | Voltshot,Alloy Magazine; Firefly; Fluted Barrel; High-Caliber Rounds; Voltshot,23
+Uzume RR4,2065081837,ADDED,exact socket and frame compatibility,Fluted Barrel | Appended Mag | Lead from Gold | Explosive Payload,Appended Mag; Explosive Payload; Fluted Barrel; Lead from Gold,15
+Uzume RR4 (Adept),1891996599,ADDED,exact socket and frame compatibility,Fluted Barrel | Appended Mag | Attrition Orbs; Fourth Time's the Charm; Lead from Gold | Deconstruct; Explosive Payload; Precision Instrument,Appended Mag; Attrition Orbs; Deconstruct; Explosive Payload; Fluted Barrel; Fourth Time's the Charm; Lead from Gold; Precision Instrument,63
+Uzume RR4 (Adept),3610521673,ADDED,exact socket and frame compatibility,Fluted Barrel | Appended Mag | Attrition Orbs; Fourth Time's the Charm; Lead from Gold | Deconstruct; Explosive Payload; Precision Instrument,Appended Mag; Attrition Orbs; Deconstruct; Explosive Payload; Fluted Barrel; Fourth Time's the Charm; Lead from Gold; Precision Instrument,63
+Uzume RR4 (Adept),852228780,ADDED,exact socket and frame compatibility,Fluted Barrel | Appended Mag | Lead from Gold | Explosive Payload,Appended Mag; Explosive Payload; Fluted Barrel; Lead from Gold,15
+VS Chill Inhibitor,1762785662,ADDED,exact socket and frame compatibility,Quick Launch | Spike Grenades | Cascade Point; Envious Arsenal | Explosive Light; Surrounded,Cascade Point; Envious Arsenal; Explosive Light; Quick Launch; Spike Grenades; Surrounded,35
+VS Gravitic Arrest,93061497,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Accelerated Coils | Demolitionist | Withering Gaze,Accelerated Coils; Arrowhead Brake; Demolitionist; Fluted Barrel; Withering Gaze,23
+VS Pyroelectric Propellant,4232480042,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Alloy Magazine; High-Caliber Rounds | Attrition Orbs | Jolting Feedback,Alloy Magazine; Arrowhead Brake; Attrition Orbs; Fluted Barrel; High-Caliber Rounds; Jolting Feedback,35
+VS Velocity Baton,1762785663,ADDED,exact socket and frame compatibility,Quick Launch | High-Velocity Rounds | Demolitionist; Repulsor Brace; Unrelenting | Attrition Orbs; Destabilizing Rounds,Attrition Orbs; Demolitionist; Destabilizing Rounds; High-Velocity Rounds; Quick Launch; Repulsor Brace; Unrelenting,47
+Veles-X,2276328320,ADDED,exact socket and frame compatibility, |  | Repulsor Brace | ,Repulsor Brace,1
+Vengeful Whisper,839344841,ADDED,exact socket and frame compatibility,Elastic String | Compact Arrow Shaft | Explosive Head; Slice | Hatchling,Compact Arrow Shaft; Elastic String; Explosive Head; Hatchling; Slice,23
+Vision of Confluence,3186018373,ADDED,exact socket and frame compatibility,Fluted Barrel | Alloy Magazine |  | Firefly,Alloy Magazine; Firefly; Fluted Barrel,7
+Vision of Confluence (Timelost),690668916,ADDED,exact socket and frame compatibility,Fluted Barrel | Alloy Magazine |  | Firefly,Alloy Magazine; Firefly; Fluted Barrel,7
+Vouchsafe,3242168339,ADDED,exact socket and frame compatibility,Fluted Barrel | Alloy Magazine |  | Explosive Payload,Alloy Magazine; Explosive Payload; Fluted Barrel,7
+Vouchsafe,355922321,ADDED,exact socket and frame compatibility,Fluted Barrel | Alloy Magazine | Repulsor Brace | Destabilizing Rounds; Explosive Payload,Alloy Magazine; Destabilizing Rounds; Explosive Payload; Fluted Barrel; Repulsor Brace,23
+Vulpecula,1622998472,ADDED,exact socket and frame compatibility,Fluted Barrel | Alloy Magazine | Shoot to Loot | Explosive Payload,Alloy Magazine; Explosive Payload; Fluted Barrel; Shoot to Loot,15
+Warden's Law,1821529912,ADDED,exact socket and frame compatibility,Fluted Barrel | Alloy Magazine | Enlightened Action | Rampage,Alloy Magazine; Enlightened Action; Fluted Barrel; Rampage,15
+Warden's Law,233423981,ADDED,exact socket and frame compatibility, | Alloy Magazine |  | ,Alloy Magazine,1
+Warden's Law (Adept),267089201,ADDED,exact socket and frame compatibility,Fluted Barrel | Alloy Magazine | Enlightened Action | Rampage,Alloy Magazine; Enlightened Action; Fluted Barrel; Rampage,15
+Warden's Law (Adept),3250744600,ADDED,exact socket and frame compatibility,Fluted Barrel | Alloy Magazine | Demolitionist; Enlightened Action | Rampage,Alloy Magazine; Demolitionist; Enlightened Action; Fluted Barrel; Rampage,23
+Watchful Eye (Adept),2856225832,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Alloy Magazine; Extended Mag; High-Caliber Rounds | Field Prep; Overflow; Wellspring | Elemental Honing; Jolting Feedback; Killing Tally,Alloy Magazine; Arrowhead Brake; Elemental Honing; Extended Mag; Field Prep; Fluted Barrel; High-Caliber Rounds; Jolting Feedback; Killing Tally; Overflow; Wellspring,191
+Watchful Eye (Adept),737409399,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Alloy Magazine; Extended Mag; High-Caliber Rounds | Field Prep; Overflow; Wellspring | Elemental Honing; Jolting Feedback; Killing Tally,Alloy Magazine; Arrowhead Brake; Elemental Honing; Extended Mag; Field Prep; Fluted Barrel; High-Caliber Rounds; Jolting Feedback; Killing Tally; Overflow; Wellspring,191
+Wendigo GL3,578459533,ADDED,exact socket and frame compatibility, |  | Auto-Loading Holster | Explosive Light,Auto-Loading Holster; Explosive Light,3
+Wendigo GL3 (Adept),3915197957,ADDED,exact socket and frame compatibility,Quick Launch | Spike Grenades | Auto-Loading Holster; Clown Cartridge | Cascade Point; Explosive Light,Auto-Loading Holster; Cascade Point; Clown Cartridge; Explosive Light; Quick Launch; Spike Grenades,35
+Wendigo GL3 (Adept),555148853,ADDED,exact socket and frame compatibility,Quick Launch | Spike Grenades | Auto-Loading Holster; Clown Cartridge | Cascade Point; Explosive Light,Auto-Loading Holster; Cascade Point; Clown Cartridge; Explosive Light; Quick Launch; Spike Grenades,35
+Whispering Slab,211938782,ADDED,exact socket and frame compatibility,Elastic String | Compact Arrow Shaft | Archer's Tempo | ,Archer's Tempo; Compact Arrow Shaft; Elastic String,7
+Whistler's Whim (Adept),161675590,ADDED,exact socket and frame compatibility,Elastic String | Compact Arrow Shaft | Cornered; Rapid Hit | Archer's Tempo; Kill Clip; Successful Warm-Up,Archer's Tempo; Compact Arrow Shaft; Cornered; Elastic String; Kill Clip; Rapid Hit; Successful Warm-Up,47
+Whistler's Whim (Adept),711889599,ADDED,exact socket and frame compatibility,Elastic String | Compact Arrow Shaft | Cornered; Rapid Hit | Archer's Tempo; Kill Clip; Successful Warm-Up,Archer's Tempo; Compact Arrow Shaft; Cornered; Elastic String; Kill Clip; Rapid Hit; Successful Warm-Up,47
+Wild Style (Adept),959037361,ADDED,exact socket and frame compatibility,Quick Launch | Disorienting Grenades; Spike Grenades | Reconstruction | Bait and Switch; Surrounded,Bait and Switch; Disorienting Grenades; Quick Launch; Reconstruction; Spike Grenades; Surrounded,35
+Word of Crota (Adept),3926103986,ADDED,exact socket and frame compatibility,Fluted Barrel | Alloy Magazine | Collective Demolition; Dragonfly; Repulsor Brace | Destabilizing Rounds; Master of Arms,Alloy Magazine; Collective Demolition; Destabilizing Rounds; Dragonfly; Fluted Barrel; Master of Arms; Repulsor Brace,47
+Yesterday's Question (Adept),2378785953,ADDED,exact socket and frame compatibility,Fluted Barrel | Alloy Magazine; High-Caliber Rounds | Dragonfly | Voltshot,Alloy Magazine; Dragonfly; Fluted Barrel; High-Caliber Rounds; Voltshot,23
+Zealot's Reward,2209003210,ADDED,exact socket and frame compatibility,Arrowhead Brake; Fluted Barrel | Accelerated Coils | Auto-Loading Holster | ,Accelerated Coils; Arrowhead Brake; Auto-Loading Holster; Fluted Barrel,11
+Zephyr,1911078836,ADDED,exact socket and frame compatibility,Jagged Edge; Tempered Edge | Heavy Guard; Swordmaster's Guard | Relentless Strikes | Cold Steel; Surrounded; Whirlwind Blade,Cold Steel; Heavy Guard; Jagged Edge; Relentless Strikes; Surrounded; Swordmaster's Guard; Tempered Edge; Whirlwind Blade,71
+Zephyr,3400256755,ADDED,exact socket and frame compatibility,Jagged Edge; Tempered Edge | Heavy Guard; Swordmaster's Guard | Relentless Strikes | Cold Steel; Whirlwind Blade,Cold Steel; Heavy Guard; Jagged Edge; Relentless Strikes; Swordmaster's Guard; Tempered Edge; Whirlwind Blade,53
+Zephyr,396910433,ADDED,exact socket and frame compatibility,Jagged Edge; Tempered Edge | Heavy Guard; Swordmaster's Guard | Relentless Strikes | Cold Steel; Surrounded; Whirlwind Blade,Cold Steel; Heavy Guard; Jagged Edge; Relentless Strikes; Surrounded; Swordmaster's Guard; Tempered Edge; Whirlwind Blade,71
+Adamantite,2987244302,EXTENDED,exact socket and frame compatibility,Full Bore | Accurized Rounds | Reciprocity; Slice | Attrition Orbs; Hatchling; Tear,Attrition Orbs; Slice,24
+Adamantite,3229982889,EXTENDED,exact socket and frame compatibility,Full Bore | Accurized Rounds | Reciprocity; Slice | Attrition Orbs; Hatchling; Tear,Attrition Orbs; Slice,24
+Unvoiced,3360937899,EXTENDED,exact socket and frame compatibility,Fluted Barrel | Assault Mag | Fourth Time's the Charm; Redirection | Bait and Switch; Elemental Honing; Vorpal Weapon,Elemental Honing,12
+A Sudden Death,1904170910,SKIP,ambiguous Aegis variant mapping,,,0
+A Sudden Death,4097972038,SKIP,ambiguous Aegis variant mapping,,,0
+A Sudden Death (Adept),1626437786,SKIP,ambiguous Aegis variant mapping,,,0
+A Sudden Death (Adept),2764074355,SKIP,ambiguous Aegis variant mapping,,,0
+A Swift Verdict,3854037061,SKIP,could not identify four perk sockets,,,0
+Adjudicator,2094938673,SKIP,could not identify four perk sockets,,,0
+Adored,4184808992,SKIP,no matching Aegis perks in exact sockets,,,0
+Adverse Possession IX,1531295694,SKIP,could not identify four perk sockets,,,0
+Allied Demand,982229638,SKIP,could not identify four perk sockets,,,0
+Alone as a god,3380742308,SKIP,could not identify four perk sockets,,,0
+Annual Skate,2145476623,SKIP,could not identify four perk sockets,,,0
+Autumn Wind,1674742470,SKIP,could not identify four perk sockets,,,0
+Battle Scar,1178397319,SKIP,could not identify four perk sockets,,,0
+Berenger's Memory,1983332562,SKIP,could not identify four perk sockets,,,0
+BrayTech Osprey,1929278169,SKIP,could not identify four perk sockets,,,0
+Breakneck,324382200,SKIP,no matching Aegis perks in exact sockets,,,0
+Cartesian Coordinate,2502422772,SKIP,could not identify four perk sockets,,,0
+Chattering Bone,568515759,SKIP,ambiguous Aegis variant mapping,,,0
+Cold Comfort,2760833884,SKIP,ambiguous Aegis variant mapping,,,0
+Cold Comfort,839786290,SKIP,ambiguous Aegis variant mapping,,,0
+Cold Comfort (Adept),1817605554,SKIP,ambiguous Aegis variant mapping,,,0
+Cold Comfort (Adept),2126543269,SKIP,ambiguous Aegis variant mapping,,,0
+Contingency Plan,2625782213,SKIP,could not identify four perk sockets,,,0
+Controlling Vision,48361212,SKIP,could not identify four perk sockets,,,0
+Crimil's Dagger,3649055823,SKIP,could not identify four perk sockets,,,0
+Crown-Splitter,1180270694,SKIP,could not identify four perk sockets,,,0
+D.F.A.,4238497225,SKIP,could not identify four perk sockets,,,0
+Dark Decider,1942069133,SKIP,could not identify four perk sockets,,,0
+Deadpan Delivery,3582424018,SKIP,could not identify four perk sockets,,,0
+Death Adder,2517599010,SKIP,could not identify four perk sockets,,,0
+Dire Promise,582335600,SKIP,could not identify four perk sockets,,,0
+Distant Tumulus,2738174948,SKIP,could not identify four perk sockets,,,0
+Double-Edged Answer,3551104348,SKIP,could not identify four perk sockets,,,0
+Drang,2362471600,SKIP,no matching Aegis perks in exact sockets,,,0
+Duty Bound,1457979868,SKIP,could not identify four perk sockets,,,0
+Enigma's Draw,2581162758,SKIP,could not identify four perk sockets,,,0
+Escape Velocity,1459443448,SKIP,could not identify four perk sockets,,,0
+Eternal Blazon,1927800278,SKIP,could not identify four perk sockets,,,0
+Falling Guillotine,1815105249,SKIP,ambiguous Aegis variant mapping,,,0
+Falling Guillotine,243425374,SKIP,ambiguous Aegis variant mapping,,,0
+Felwinter's Lie,1179141605,SKIP,no matching Aegis perks in exact sockets,,,0
+"First In, Last Out",515224227,SKIP,could not identify four perk sockets,,,0
+Forbearance,2480074702,SKIP,ambiguous Aegis variant mapping,,,0
+Forbearance,568611921,SKIP,ambiguous Aegis variant mapping,,,0
+Forbearance (Adept),4038592169,SKIP,ambiguous Aegis variant mapping,,,0
+Greasy Luck,1685406703,SKIP,ambiguous Aegis variant mapping,,,0
+Greasy Luck,1757202961,SKIP,ambiguous Aegis variant mapping,,,0
+Greasy Luck (Adept),1050582210,SKIP,ambiguous Aegis variant mapping,,,0
+Greasy Luck (Adept),3210739171,SKIP,ambiguous Aegis variant mapping,,,0
+Honor's Edge,2276266837,SKIP,could not identify four perk sockets,,,0
+Hoosegow,417474224,SKIP,could not identify four perk sockets,,,0
+Infinite Paths 8,161537637,SKIP,could not identify four perk sockets,,,0
+Interference VI,1443049976,SKIP,could not identify four perk sockets,,,0
+Jian 7 Rifle,625672050,SKIP,could not identify four perk sockets,,,0
+Jorum's Claw,622058944,SKIP,could not identify four perk sockets,,,0
+Judgment,1773934241,SKIP,ambiguous Aegis variant mapping,,,0
+Judgment,2969415423,SKIP,ambiguous Aegis variant mapping,,,0
+Judgment (Adept),1987644603,SKIP,ambiguous Aegis variant mapping,,,0
+Judgment (Adept),3329218848,SKIP,ambiguous Aegis variant mapping,,,0
+Last Perdition,962412079,SKIP,could not identify four perk sockets,,,0
+Last Rite,542573208,SKIP,no matching Aegis perks in exact sockets,,,0
+Legal Action II,1760543913,SKIP,could not identify four perk sockets,,,0
+Liminal Vigil,1460079227,SKIP,ambiguous Aegis variant mapping,,,0
+Liminal Vigil,3138208275,SKIP,ambiguous Aegis variant mapping,,,0
+Liminal Vigil (Adept),1905934655,SKIP,ambiguous Aegis variant mapping,,,0
+Liminal Vigil (Adept),3421639790,SKIP,ambiguous Aegis variant mapping,,,0
+Long Arm,14929251,SKIP,ambiguous Aegis variant mapping,,,0
+Long Arm,8293111,SKIP,ambiguous Aegis variant mapping,,,0
+Long Arm (Adept),3692140710,SKIP,ambiguous Aegis variant mapping,,,0
+Long Arm (Adept),4239378215,SKIP,ambiguous Aegis variant mapping,,,0
+Luna's Howl,153979396,SKIP,no matching Aegis perks in exact sockets,,,0
+Main Ingredient,3445437901,SKIP,could not identify four perk sockets,,,0
+Memory Interdict,3329842376,SKIP,could not identify four perk sockets,,,0
+Midnight Coup,1128225405,SKIP,could not identify four perk sockets,,,0
+Multimach CCX,4265183314,SKIP,could not identify four perk sockets,,,0
+Nameless Midnight,1960218487,SKIP,could not identify four perk sockets,,,0
+Negative Space,287042892,SKIP,could not identify four perk sockets,,,0
+New Pacific Epitaph,1125217994,SKIP,ambiguous Aegis variant mapping,,,0
+New Pacific Epitaph,2059741649,SKIP,ambiguous Aegis variant mapping,,,0
+New Pacific Epitaph,492673102,SKIP,ambiguous Aegis variant mapping,,,0
+No Survivors,3262192268,SKIP,ambiguous Aegis variant mapping,,,0
+No Survivors,4193602194,SKIP,ambiguous Aegis variant mapping,,,0
+No Survivors (Adept),1157220231,SKIP,ambiguous Aegis variant mapping,,,0
+No Survivors (Adept),189194532,SKIP,ambiguous Aegis variant mapping,,,0
+Occluded Finality,3434507093,SKIP,could not identify four perk sockets,,,0
+Orewing's Maul,1870979911,SKIP,could not identify four perk sockets,,,0
+Origin Story,1644162710,SKIP,could not identify four perk sockets,,,0
+Perfect Paradox,2248667690,SKIP,could not identify four perk sockets,,,0
+Persuader,2290863050,SKIP,could not identify four perk sockets,,,0
+Pleiades Corrector,1342668638,SKIP,could not identify four perk sockets,,,0
+Positive Outlook,3393130645,SKIP,could not identify four perk sockets,,,0
+Prosecutor,1909527966,SKIP,ambiguous Aegis variant mapping,,,0
+Prosecutor,2129814338,SKIP,ambiguous Aegis variant mapping,,,0
+Prosecutor,3483591058,SKIP,ambiguous Aegis variant mapping,,,0
+Prosecutor (Adept),4025177550,SKIP,ambiguous Aegis variant mapping,,,0
+Prosecutor (Adept),749483159,SKIP,ambiguous Aegis variant mapping,,,0
+Quickfang,1180270692,SKIP,could not identify four perk sockets,,,0
+Reckless Oracle,3385326721,SKIP,ambiguous Aegis variant mapping,,,0
+Relentless,3681280908,SKIP,ambiguous Aegis variant mapping,,,0
+Relentless,435821041,SKIP,ambiguous Aegis variant mapping,,,0
+Relentless (Adept),1066598837,SKIP,ambiguous Aegis variant mapping,,,0
+Relentless (Adept),1827058652,SKIP,ambiguous Aegis variant mapping,,,0
+Resounding,1824586582,SKIP,no matching Aegis perks in exact sockets,,,0
+Retrofuturist,1325579289,SKIP,could not identify four perk sockets,,,0
+Scathelocke,3762467078,SKIP,could not identify four perk sockets,,,0
+Service Revolver,2171006181,SKIP,could not identify four perk sockets,,,0
+Shepherd's Watch,3312073053,SKIP,could not identify four perk sockets,,,0
+Shining Sphere,432716552,SKIP,could not identify four perk sockets,,,0
+Silicon Neuroma,990416096,SKIP,could not identify four perk sockets,,,0
+Spoiler Alert,819358961,SKIP,could not identify four perk sockets,,,0
+Steel Sybil Z-14,4174481098,SKIP,could not identify four perk sockets,,,0
+Stochastic Variable,1339362514,SKIP,could not identify four perk sockets,,,0
+Succession,3612338554,SKIP,ambiguous Aegis variant mapping,,,0
+Succession,570866107,SKIP,ambiguous Aegis variant mapping,,,0
+Tarantula,2502422775,SKIP,could not identify four perk sockets,,,0
+Terminus Horizon,2730671571,SKIP,ambiguous Aegis variant mapping,,,0
+Terminus Horizon,487205709,SKIP,ambiguous Aegis variant mapping,,,0
+Terminus Horizon (Adept),2210806903,SKIP,ambiguous Aegis variant mapping,,,0
+Terminus Horizon (Adept),4267192886,SKIP,ambiguous Aegis variant mapping,,,0
+The Domino,4272442416,SKIP,could not identify four perk sockets,,,0
+The Fool's Remedy,3424403076,SKIP,could not identify four perk sockets,,,0
+The Hero's Burden,2909905776,SKIP,could not identify four perk sockets,,,0
+The Last Breath,1503609584,SKIP,could not identify four perk sockets,,,0
+The Number,3854359821,SKIP,could not identify four perk sockets,,,0
+The Recluse,3354242550,SKIP,no matching Aegis perks in exact sockets,,,0
+The Showrunner,1200414607,SKIP,could not identify four perk sockets,,,0
+The Steady Hand,1189790632,SKIP,could not identify four perk sockets,,,0
+The Vision,293505772,SKIP,could not identify four perk sockets,,,0
+The Wizened Rebuke,2961807684,SKIP,could not identify four perk sockets,,,0
+Timelines' Vertex,1006783454,SKIP,could not identify four perk sockets,,,0
+Truthteller,3252697558,SKIP,could not identify four perk sockets,,,0
+Wilderflight,2306182339,SKIP,ambiguous Aegis variant mapping,,,0
+Wilderflight,2982006965,SKIP,ambiguous Aegis variant mapping,,,0
+Wilderflight (Adept),2477408004,SKIP,ambiguous Aegis variant mapping,,,0
+Wilderflight (Adept),559523765,SKIP,ambiguous Aegis variant mapping,,,0
+Wishbringer,3190698551,SKIP,could not identify four perk sockets,,,0
+Zaouli's Bane (Harrowed),291092617,SKIP,ambiguous Aegis variant mapping,,,0
