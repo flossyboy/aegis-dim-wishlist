@@ -1,0 +1,35 @@
+name: Legacy coverage audit v2 (test only)
+on:
+  push:
+    branches:
+      - legacy-coverage-test-v2-2026-12-23
+    paths:
+      - '.github/workflows/legacy-coverage-test.yml'
+      - 'legacy_expand.py'
+      - 'legacy_audit_source.json'
+permissions:
+  contents: write
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run additive manifest validation
+        run: python3 legacy_expand.py
+      - name: Publish test results only to test branch
+        if: success()
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add aegis_endgame_pve_dim_wishlist.txt legacy_patch.txt legacy_audit_report.csv
+          git commit -m 'Validated additive legacy wishlist expansion (test only)'
+          git push origin HEAD:legacy-coverage-test-v2-2026-12-23
+      - uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: legacy-wishlist-test
+          path: |
+            aegis_endgame_pve_dim_wishlist.txt
+            legacy_patch.txt
+            legacy_audit_report.csv
