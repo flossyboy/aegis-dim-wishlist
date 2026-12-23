@@ -125,12 +125,18 @@ def main():
             if h in historic or h in observed:rec.update(x.casefold() for x in row['crossed'][slot])
             p=slotsets[i] | observed.get(h,{}).get(i,set())
             valid={k for k in p if name(items.get(k,{})).casefold() in rec}
+            # DIM automatically matches enhanced perks against their normal hashes.
+            # Choose one exact-socket representative per perk name, prioritizing the normal trait.
+            byname=collections.defaultdict(list)
+            for k in valid:byname[name(items[k]).casefold()].append(k)
+            valid={min(ks,key=lambda k:('enhanced' in items[k].get('itemTypeDisplayName','').casefold(),k not in seenperks,int(k))) for ks in byname.values()}
             # Do not transfer an explicitly obsolete perk to a canonical current version.
             allowed.append(sorted(valid,key=int));names.append('; '.join(sorted({name(items[k]) for k in valid})))
         if not any(allowed):
             if h not in existing:results.append((name(d),h,'SKIP','no matching Aegis perks in exact sockets','','',0))
             continue
-        newperks=set().union(*map(set,allowed))-seenperks
+        knownnames={name(items.get(k,{})).casefold() for k in seenperks}
+        newperks={k for k in set().union(*map(set,allowed)) if name(items[k]).casefold() not in knownnames}
         if h in existing and not newperks:continue
         generated=[]
         for choice in itertools.product(*[[None,*p] for p in allowed]):
@@ -153,7 +159,7 @@ def main():
         # source note (masterwork and Aegis reasoning) remains intact; explicit legacy label.
         patch.append(f'// Legacy: {name(d)} | {head[1]} | Aegis {head[2]} | item {h}')
         for combo in generated:
-            patch.extend([f'//notes:Aegis {head[2]} — {len(combo)}/4 — MW: {suffix}\\nLegacy variant; ranking inherited from Aegis source, exact perk compatibility checked.',f'dimwishlist:item={h}&perks='+','.join(combo)])
+            patch.extend([f'//notes:Aegis {head[2]} — {len(combo)}/4 — MW: {suffix}\\nLegacy variant; Aegis rank inherited.',f'dimwishlist:item={h}&perks='+','.join(combo)])
         total+=len(generated)
         results.append((name(d),h,'ADDED' if h not in existing else 'EXTENDED','exact socket and frame compatibility',' | '.join(names),'; '.join(sorted({name(items.get(k,{})) for k in newperks})),len(generated)))
     if not total:raise RuntimeError('No validated new recommendations; refusing empty patch')
@@ -171,6 +177,7 @@ def main():
         w=csv.writer(f);w.writerow(['weapon','item_hash','status','reason','slot recommendations (barrel | mag | perk1 | perk2)','new perks','entries']);w.writerows(sorted(results,key=lambda r:(r[2],r[0],r[1])))
     final=original+(b'' if original.endswith(b'\n') else b'\n')+b'\n'+out.encode('utf-8')
     assert final.startswith(original)
+    if len(final)>95*1024*1024:raise RuntimeError(f'File exceeds safe GitHub size: {len(final)}')
     LIVE.write_bytes(final)
     assert LIVE.read_bytes()[:len(original)]==original
     print(f'PASS: {sum(map(len,existing.values()))} unique original match sets across {len(existing)} hashes preserved byte-for-byte; added {total} entries across {novel_hashes} newly covered and {covered_hashes} extended hashes.')
